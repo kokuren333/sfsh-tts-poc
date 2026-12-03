@@ -29,12 +29,10 @@
 </head>
 <body>
 <h1>女性の解放（J.S.ミル）— トップページ読み上げ</h1>
-<div class="sub">AivisSpeech（kokuren_3rd）で事前生成した MP3（32kbps mono）を再生する音楽プレイヤー型 PoC。Web Speech 経路は使わない。</div>
+<div class="sub">AivisSpeech で事前生成した MP3（32kbps mono）を再生する音楽プレイヤー型 PoC。デフォルトの声は「まお」。Web Speech 経路は使わない。</div>
 
-<div class="srcrow" role="group" aria-label="音声の配信元">
-  <button id="srcPages" class="active">配信元: このサイト (Pages)</button>
-  <button id="srcRelease">配信元: sfsh-yomiage (Release)</button>
-</div>
+<div class="srcrow" id="voiceRow" role="group" aria-label="声の選択"></div>
+<div class="srcrow" id="variantRow" role="group" aria-label="音声のバリエーション"></div>
 <div class="latency" id="latency"></div>
 
 <div class="controls">
@@ -50,7 +48,7 @@
 
 <div id="paras"></div>
 
-<p class="credit">音声: AivisSpeech Engine 1.3.0 / kokuren_3rd（ノーマル）で生成。読みは SFSH のかなデータ（Haiku 生成）で固定し、イントネーションはエンジン推定。段落をタップするとその位置から再生します。ロック画面・バックグラウンドでは Media Session 経由で操作できます。</p>
+<p class="credit">音声: AivisSpeech Engine 1.3.0 で生成。まお（ノーマル）は GPU バッチ合成、kokuren_3rd（ノーマル）は CPU 合成。読みは SFSH のかなデータ（Haiku 生成）で固定し、イントネーションはエンジン推定。BGMあり版は「Glass Weather」（BiimSlideMaker）をループで −22dB に敷いたもの。段落をタップするとその位置から再生します。ロック画面・バックグラウンドでは Media Session 経由で操作できます。</p>
 
 <audio id="audio" preload="metadata"></audio>
 <script src="aivis-player.js"></script>

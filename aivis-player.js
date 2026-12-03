@@ -1,8 +1,27 @@
 "use strict";
-const SOURCES = {
-  pages:   { label: "このサイト (Pages)", url: "aivis/josei-no-kaihou.mp3" },
-  release: { label: "sfsh-yomiage (Release)",
-             url: "https://github.com/kokuren333/sfsh-yomiage/releases/download/poc-josei-no-kaihou/josei-no-kaihou.mp3" },
+const REL = "https://github.com/kokuren333/sfsh-yomiage/releases/download/";
+const VOICES = {
+  mao: {
+    label: "まお（デフォルト）",
+    artist: "まお (AivisSpeech)",
+    cuesUrl: "aivis/cues-mao.json",
+    variants: [
+      { id: "mao-plain", label: "BGMなし (Release)",
+        url: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao.mp3" },
+      { id: "mao-bgm", label: "BGMあり (Release)",
+        url: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao-bgm.mp3" },
+    ],
+  },
+  kokuren: {
+    label: "kokuren_3rd",
+    artist: "kokuren_3rd (AivisSpeech)",
+    cuesUrl: "aivis/cues.json",
+    variants: [
+      { id: "koku-pages", label: "このサイト (Pages)", url: "aivis/josei-no-kaihou.mp3" },
+      { id: "koku-release", label: "sfsh-yomiage (Release)",
+        url: REL + "poc-josei-no-kaihou/josei-no-kaihou.mp3" },
+    ],
+  },
 };
 const audio = document.getElementById("audio");
 const playBtn = document.getElementById("playBtn");
@@ -13,8 +32,11 @@ const speed = document.getElementById("speed");
 const speedVal = document.getElementById("speedVal");
 const parasEl = document.getElementById("paras");
 const latencyEl = document.getElementById("latency");
+const voiceRow = document.getElementById("voiceRow");
+const variantRow = document.getElementById("variantRow");
 let cues = [];
-let currentSrc = "pages";
+let curVoice = "mao";
+let curVariant = { mao: 0, kokuren: 0 };
 let loadStart = 0;
 
 const fmt = (s) => {
@@ -23,27 +45,76 @@ const fmt = (s) => {
   return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
 };
 
-function setSource(key, keepTime) {
+function currentTrack() {
+  const v = VOICES[curVoice];
+  return v.variants[curVariant[curVoice]];
+}
+
+function renderButtons() {
+  voiceRow.innerHTML = "";
+  Object.keys(VOICES).forEach((key) => {
+    const b = document.createElement("button");
+    b.textContent = "声: " + VOICES[key].label;
+    b.classList.toggle("active", key === curVoice);
+    b.addEventListener("click", () => { if (key !== curVoice) setVoice(key); });
+    voiceRow.appendChild(b);
+  });
+  variantRow.innerHTML = "";
+  VOICES[curVoice].variants.forEach((variant, i) => {
+    const b = document.createElement("button");
+    b.textContent = variant.label;
+    b.classList.toggle("active", i === curVariant[curVoice]);
+    b.addEventListener("click", () => {
+      if (i !== curVariant[curVoice]) { curVariant[curVoice] = i; renderButtons(); setSource(true); }
+    });
+    variantRow.appendChild(b);
+  });
+}
+
+function setSource(keepTime) {
   const wasPlaying = !audio.paused;
   const t = keepTime ? audio.currentTime : 0;
-  currentSrc = key;
-  document.getElementById("srcPages").classList.toggle("active", key === "pages");
-  document.getElementById("srcRelease").classList.toggle("active", key === "release");
+  const track = currentTrack();
   loadStart = performance.now();
-  latencyEl.textContent = SOURCES[key].label + ": 読み込み中…";
-  audio.src = SOURCES[key].url;
+  latencyEl.textContent = track.label + ": 読み込み中…";
+  audio.src = track.url;
   audio.load();
   audio.addEventListener("canplay", function h() {
     audio.removeEventListener("canplay", h);
     const ms = Math.round(performance.now() - loadStart);
-    latencyEl.textContent = SOURCES[key].label + ": 再生可能まで " + ms + " ms";
+    latencyEl.textContent = track.label + ": 再生可能まで " + ms + " ms";
     if (t > 0) audio.currentTime = t;
     if (wasPlaying) audio.play();
   });
+  if ("mediaSession" in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: "女性の解放 — トップページ読み上げ",
+      artist: VOICES[curVoice].artist,
+      album: "SFSH 読み上げ PoC",
+    });
+  }
 }
 
-document.getElementById("srcPages").addEventListener("click", () => setSource("pages", true));
-document.getElementById("srcRelease").addEventListener("click", () => setSource("release", true));
+function loadCues() {
+  fetch(VOICES[curVoice].cuesUrl).then(r => r.json()).then(data => {
+    cues = data.cues;
+    parasEl.innerHTML = "";
+    cues.forEach((c) => {
+      const p = document.createElement("p");
+      p.textContent = c.text;
+      if (c.key.endsWith("/heading")) p.classList.add("heading");
+      p.addEventListener("click", () => { audio.currentTime = c.start; audio.play(); });
+      parasEl.appendChild(p);
+    });
+  });
+}
+
+function setVoice(key) {
+  curVoice = key;
+  renderButtons();
+  loadCues();
+  setSource(false);
+}
 
 playBtn.addEventListener("click", () => { audio.paused ? audio.play() : audio.pause(); });
 audio.addEventListener("play", () => { playBtn.textContent = "⏸"; });
@@ -85,23 +156,7 @@ audio.addEventListener("timeupdate", () => {
   }
 });
 
-fetch("aivis/cues.json").then(r => r.json()).then(data => {
-  cues = data.cues;
-  cues.forEach((c, i) => {
-    const p = document.createElement("p");
-    p.textContent = c.text;
-    if (c.key.endsWith("/heading")) p.classList.add("heading");
-    p.addEventListener("click", () => { audio.currentTime = c.start; audio.play(); });
-    parasEl.appendChild(p);
-  });
-});
-
 if ("mediaSession" in navigator) {
-  navigator.mediaSession.metadata = new MediaMetadata({
-    title: "女性の解放 — トップページ読み上げ",
-    artist: "kokuren_3rd (AivisSpeech)",
-    album: "SFSH 読み上げ PoC",
-  });
   navigator.mediaSession.setActionHandler("play", () => audio.play());
   navigator.mediaSession.setActionHandler("pause", () => audio.pause());
   navigator.mediaSession.setActionHandler("seekto", (d) => {
@@ -116,4 +171,6 @@ if ("mediaSession" in navigator) {
   });
 }
 
-setSource("pages", false);
+renderButtons();
+loadCues();
+setSource(false);
