@@ -19,7 +19,9 @@
  *  - the paragraph being read is highlighted (.tts-current on its block) and followed by
  *    scrolling; a manual scroll suspends the follow for `followPauseMs`, and the 「現在位置へ」
  *    button resumes it;
- *  - moving the seek bar moves the highlight and the scroll to the paragraph at that time;
+ *  - dragging the seek bar moves the highlight with it; on release the reading position
+ *    and the scroll settle to that paragraph (during the drag the follow button and the
+ *    scroll stay frozen, so the button cannot strobe);
  *  - tapping a paragraph that has a cue seeks there and plays;
  *  - the BGM bed plays in parallel with the voice (its level is baked into the bed file);
  *    the BGM toggle only starts/stops the bed, so the reading position never moves;
@@ -155,19 +157,19 @@ export function mount(options) {
     const bar = el('div', 'tts-bar');
     bar.setAttribute('role', 'group');
     bar.setAttribute('aria-label', options.label || TEXT.group);
-    const button = (cls, icon, text, aria) => {
+    const button = (cls, text, aria) => {
         const b = el('button', `tts-btn ${cls}`);
         b.type = 'button';
-        const i = el('span', 'tts-btn__icon', icon);
+        const i = el('span', 'tts-btn__icon');
         i.setAttribute('aria-hidden', 'true');
         const t = el('span', 'tts-btn__text', text);
         b.append(i, t);
         b.setAttribute('aria-label', aria);
         return { b, t };
     };
-    const play = button('tts-play', '▶︎', TEXT.play, TEXT.playAria);
-    const pause = button('tts-pause', '❚❚', TEXT.pause, TEXT.pauseAria);
-    const stop = button('tts-stop', '■︎', TEXT.stop, TEXT.stopAria);
+    const play = button('tts-play', TEXT.play, TEXT.playAria);
+    const pause = button('tts-pause', TEXT.pause, TEXT.pauseAria);
+    const stop = button('tts-stop', TEXT.stop, TEXT.stopAria);
     const rateLabel = el('label', 'tts-rate');
     const rateText = el('span', 'tts-rate__text', TEXT.rate);
     const rateSel = el('select', 'tts-rate__select');
@@ -179,8 +181,8 @@ export function mount(options) {
         rateSel.append(o);
     }
     rateLabel.append(rateText, rateSel);
-    const bgm = button('tts-bgm', '♪', TEXT.bgmOn, TEXT.bgmAria);
-    const follow = button('tts-follow', '↓︎', TEXT.follow, TEXT.followAria);
+    const bgm = button('tts-bgm', TEXT.bgmOn, TEXT.bgmAria);
+    const follow = button('tts-follow', TEXT.follow, TEXT.followAria);
     follow.b.hidden = true;
     const seek = el('input', 'tts-seek');
     seek.type = 'range';
@@ -240,6 +242,8 @@ export function mount(options) {
     };
     const stickyBottom = () => (state === 'playing' || state === 'paused' ? Math.max(0, host.getBoundingClientRect().bottom) : 0);
     const followCurrent = (force) => {
+        if (scrubbing)
+            return;
         if (!force && Date.now() < followPausedUntil)
             return;
         follow.b.hidden = true;
@@ -273,6 +277,8 @@ export function mount(options) {
         }
     };
     const onManualScroll = () => {
+        if (scrubbing)
+            return;
         if (state !== 'playing' && state !== 'paused')
             return;
         followPausedUntil = Date.now() + followPauseMs;
@@ -392,7 +398,8 @@ export function mount(options) {
             seek.value = String(data.duration > 0 ? Math.round((voice.currentTime / data.duration) * 1000) : 0);
             time.textContent = `${formatTime(voice.currentTime)} / ${formatTime(data.duration)}`;
         }
-        highlight(cueAt(data.cues, voice.currentTime));
+        if (!scrubbing)
+            highlight(cueAt(data.cues, voice.currentTime));
         updatePositionState();
     };
     const onError = () => { state = 'unavailable'; render(); say(TEXT.failed); };
@@ -400,10 +407,11 @@ export function mount(options) {
         scrubbing = true;
         const t = (Number(seek.value) / 1000) * data.duration;
         time.textContent = `${formatTime(t)} / ${formatTime(data.duration)}`;
-        // Ren (2026-12-03): moving the seek bar moves the highlight and the scroll with it.
+        // Ren (2026-12-03): while dragging, the highlight tracks the bar; the follow button and
+        // the scroll stay frozen (followCurrent / onManualScroll are scrub-guarded) and settle
+        // once on release in onSeekChange. Calling followCurrent here strobed the button: its
+        // programmatic scroll re-entered onManualScroll, which showed the button again.
         highlight(cueAt(data.cues, t), false);
-        followPausedUntil = 0;
-        followCurrent(true);
     };
     const onSeekChange = () => {
         scrubbing = false;
@@ -441,6 +449,11 @@ export function mount(options) {
     });
     seek.addEventListener('input', onSeekInput);
     seek.addEventListener('change', onSeekChange);
+    seek.addEventListener('pointerdown', () => { scrubbing = true; });
+    win.addEventListener('pointerup', () => {
+        if (scrubbing)
+            setTimeout(() => { scrubbing = false; }, 0);
+    });
     voice.addEventListener('play', onPlay);
     voice.addEventListener('pause', onPause);
     voice.addEventListener('ended', onEnded);

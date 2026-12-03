@@ -42,7 +42,7 @@
     },
     {
       "path": "assets/client/tts.js",
-      "sha256": "3fde3297a723d2ddff2327bc8a8cf1b15331b9717c80402199d88aba55314113"
+      "sha256": "9c35717c9b901ff6d32b6612a99f08f7ea92634aab615aa3e0b5cfb7fd045fbd"
     },
     {
       "path": "assets/filter-core.js",
@@ -101,6 +101,26 @@
       "sha256": "1623341b112e571d0c8f953e5af69284e16430514a0d957ce6ae5523be5186df"
     },
     {
+      "path": "assets/pixel/icon-tts-bgm.png",
+      "sha256": "da26967f980b57295a2c8a88024fcb1e13d38ce3c7f2a14b8bb0ff61c6c49eda"
+    },
+    {
+      "path": "assets/pixel/icon-tts-follow.png",
+      "sha256": "7159d367c5588eeaad5174d20baa3b4a4ff1d9442a935b6894d02e734ce406b4"
+    },
+    {
+      "path": "assets/pixel/icon-tts-pause.png",
+      "sha256": "c29ea3fe3ceb6c6fe57c419c1054f77d6d94381e283fa47bbec634e3545b7dfd"
+    },
+    {
+      "path": "assets/pixel/icon-tts-play.png",
+      "sha256": "3890f09c981c36db5df6c8c4a39afad2c03086c3076c19a39c2eb461021c3cc2"
+    },
+    {
+      "path": "assets/pixel/icon-tts-stop.png",
+      "sha256": "239ebac4fe4dd64f593e78db6b2813b16c3bdf23ec7ce89fce8ac2266c17b929"
+    },
+    {
       "path": "assets/pixel/icon-type.png",
       "sha256": "d60379b5978aaaff2806dee325895128f4d0169de01adb2312d87d7c23ba5ea1"
     },
@@ -126,7 +146,7 @@
     },
     {
       "path": "assets/site.css",
-      "sha256": "61d9074dad7238ad34b1946f4b78d7d504d8e30529dc26227a98ce921b272175"
+      "sha256": "ddd5ef8e614533641030a2693e43fb7aee6f90bddb78101ed3e661bc0b2e5b64"
     },
     {
       "path": "catalog.json",
