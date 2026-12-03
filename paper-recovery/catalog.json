@@ -1,0 +1,57 @@
+[
+  {
+    "work_id": "other-za-sutorakuchaa-obu-saientifikku-koraboreeshon-nettowaakusu-2001",
+    "url": "works/other-za-sutorakuchaa-obu-saientifikku-koraboreeshon-nettowaakusu-2001/",
+    "title": "The structure of scientific collaboration networks",
+    "title_original": null,
+    "title_reading": "ざ すとらくちゃー おぶ さいえんてぃふぃっく こらぼれーしょん ねっとわーくす",
+    "aliases": [
+      "https://doi.org/10.1073/pnas.98.2.404"
+    ],
+    "kind": "nonfiction",
+    "medium": "other",
+    "creators": [
+      "M. E. J. Newman"
+    ],
+    "genres": [],
+    "tags": [],
+    "status": "unknown",
+    "first_release_year": 2001,
+    "coverage_label": "全体",
+    "spoiler_max": "none",
+    "has_matrix": false,
+    "first_published_at": "2026-12-03T05:24:47.045Z",
+    "updated_at": "2026-12-03T05:24:47.045Z"
+  },
+  {
+    "work_id": "other-dekusametazon-in-hosupitarizudo-peishantsu-wizu-kobiddo-unknown",
+    "url": "works/other-dekusametazon-in-hosupitarizudo-peishantsu-wizu-kobiddo-unknown/",
+    "title": "Dexamethasone in Hospitalized Patients with Covid-19.",
+    "title_original": null,
+    "title_reading": "でくさめたぞん いん ほすぴたりずど ぺいしゃんつ うぃず こびっど ないんてぃーん",
+    "aliases": [
+      "10.1056/NEJMoa2021436"
+    ],
+    "kind": "nonfiction",
+    "medium": "other",
+    "creators": [
+      "RECOVERY Collaborative Group",
+      "Horby, Peter",
+      "Lim, Wei Shen",
+      "Emberson, Jonathan R",
+      "Mafham, Marion"
+    ],
+    "genres": [],
+    "tags": [
+      "medicine",
+      "overseas"
+    ],
+    "status": "unknown",
+    "first_release_year": 2020,
+    "coverage_label": "全体",
+    "spoiler_max": "none",
+    "has_matrix": false,
+    "first_published_at": "2026-12-03T05:30:22.140Z",
+    "updated_at": "2026-12-03T05:30:22.140Z"
+  }
+]
