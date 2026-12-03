@@ -1,0 +1,31 @@
+[
+  {
+    "work_id": "book-josei-no-kaihou-1957",
+    "url": "works/book-josei-no-kaihou-1957/",
+    "title": "女性の解放",
+    "title_original": "The Subjection of Women",
+    "title_reading": "じょせい の かいほう",
+    "aliases": [
+      "女性の解放 jsミル"
+    ],
+    "kind": "nonfiction",
+    "medium": "book",
+    "creators": [
+      "J.S.ミル",
+      "大内兵衛",
+      "大内節子"
+    ],
+    "genres": [],
+    "tags": [
+      "politics",
+      "overseas"
+    ],
+    "status": "unknown",
+    "first_release_year": 1957,
+    "coverage_label": "全体",
+    "spoiler_max": "none",
+    "has_matrix": false,
+    "first_published_at": "2026-12-02T15:43:22.496Z",
+    "updated_at": "2026-12-02T15:43:22.496Z"
+  }
+]

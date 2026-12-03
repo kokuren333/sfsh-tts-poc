@@ -1,0 +1,244 @@
+{
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "404.html",
+      "sha256": "b9c2fb9c22d4d278efac1a9ba7c4c5a6d26620dfeefd688ae138caedc33e69ef"
+    },
+    {
+      "path": "about/index.html",
+      "sha256": "aeef256048925e9b511f5a6b391f6b8aaaaaa96257d7bd4fa1ef3196924f8a53"
+    },
+    {
+      "path": "assets/audio/bed.mp3",
+      "sha256": "bbdac360babc1993684af5128412d4444afdb11ba3b5bd2560ac49928f3b5030"
+    },
+    {
+      "path": "assets/client/filters.js",
+      "sha256": "4185307f5e8d94ac8555a3a8a02988dd49e80782ce72ee70dd7f1e5d1d3f9c0c"
+    },
+    {
+      "path": "assets/client/phase.js",
+      "sha256": "91664f3f15e59c4b1d828dc56bdc4e72e790c7a3a3ebb274621f54fdb7530146"
+    },
+    {
+      "path": "assets/client/search.js",
+      "sha256": "fcaa5bdae25e972b46d1e990db70182e5e887e188305f8dd137aa1895add55c0"
+    },
+    {
+      "path": "assets/client/sort.js",
+      "sha256": "aaecfb12f8f453f0bb75fd92173a7fb70b7a8ea585e8037d4ee37d1b9c8719c0"
+    },
+    {
+      "path": "assets/client/state.js",
+      "sha256": "f640a9d5c28292dec6c9977e216afd1b895a3e258fee991c35324837bf1a53a0"
+    },
+    {
+      "path": "assets/client/tts.css",
+      "sha256": "282893be24a6698dfab001d476e01491ed568789700448998bdc3a37f0560d2d"
+    },
+    {
+      "path": "assets/client/tts.js",
+      "sha256": "81408e30d6d351ef0062c2eda61f72c3d13fe6e536938f2939d82acb550e8196"
+    },
+    {
+      "path": "assets/filter-core.js",
+      "sha256": "7cbe0076b8ccf3870a3c83a3a060ba04911088b4ffaeebc861ea4501196f7ac6"
+    },
+    {
+      "path": "assets/html.js",
+      "sha256": "b2b862836dad5ca41df2343479c4c0cd7da6b41f64bc17e184013accd67c0b2e"
+    },
+    {
+      "path": "assets/kana.js",
+      "sha256": "2d54b518e841fff45b61c2400043614812424ddda9ef131875600a232b721051"
+    },
+    {
+      "path": "assets/pixel/icon-about.png",
+      "sha256": "5a41e7a8ef39317ce0981dd5dec0c9d08ac135945d8d534566ff58425d2ffda3"
+    },
+    {
+      "path": "assets/pixel/icon-chevron-right.png",
+      "sha256": "961bc2acf4a7263d8b2af59a131513ad224cddeda0578cfd039dfc519fc2b924"
+    },
+    {
+      "path": "assets/pixel/icon-external.png",
+      "sha256": "cccf8a94939d1435492a4e701d2c9adfd98d3b37276570e6026d0d72d10ee446"
+    },
+    {
+      "path": "assets/pixel/icon-home.png",
+      "sha256": "e1630226b046f8e67c0d62e5cad05f6d9dbff4ad53417c4f8852fb9f9bb8e30e"
+    },
+    {
+      "path": "assets/pixel/icon-hub.png",
+      "sha256": "39576e9df8e6dd56f612a28b2b4c8284500ea6e8ca54de750ac00cbb6c31bde6"
+    },
+    {
+      "path": "assets/pixel/icon-list.png",
+      "sha256": "ed9e93af99300698ba7d2c9d46c60239225e92bf5e814bd129f030590c2aa3c6"
+    },
+    {
+      "path": "assets/pixel/icon-menu.png",
+      "sha256": "a64ae3642e908348811c4051154fdf675a1d97e0bfc49cb3c97d33a520a29935"
+    },
+    {
+      "path": "assets/pixel/icon-new.png",
+      "sha256": "f63a55764537fe03c5643a13a3ae89533ce4c32adb8407c2a10baf5bbc24ab57"
+    },
+    {
+      "path": "assets/pixel/icon-related.png",
+      "sha256": "579c08d12a804161b9ef0203ca1ffb5877a3d50b30bfa9e75746e68028f006c2"
+    },
+    {
+      "path": "assets/pixel/icon-search.png",
+      "sha256": "aaf84c2f73834b27b42925c38c7954121a0e0170b29847923dd1733c908a1983"
+    },
+    {
+      "path": "assets/pixel/icon-source.png",
+      "sha256": "1623341b112e571d0c8f953e5af69284e16430514a0d957ce6ae5523be5186df"
+    },
+    {
+      "path": "assets/pixel/icon-type.png",
+      "sha256": "d60379b5978aaaff2806dee325895128f4d0169de01adb2312d87d7c23ba5ea1"
+    },
+    {
+      "path": "assets/pixel/logo-header.png",
+      "sha256": "55514678b95b2bb992c64ae37a610a7ecfecd1b7df0dc395060713f44c8cab90"
+    },
+    {
+      "path": "assets/pixel/motif-divider.png",
+      "sha256": "f1329400ad42279d41fa9ae38c908780860aa4b05d759f9770ce380b6b549feb"
+    },
+    {
+      "path": "assets/pixel/motif-header-strip.png",
+      "sha256": "9f1807ef76f247ee97e63ff0109d399b255e94e6c72380143fe857b726b3f7ef"
+    },
+    {
+      "path": "assets/public-types.js",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "assets/search-core.js",
+      "sha256": "efb03bf8ed35fa1012d7fbef48399ee36ed70d0a2d6e2b85ccc29535644f53a8"
+    },
+    {
+      "path": "assets/site.css",
+      "sha256": "1cf5519eb94e76f79308d41d594eed3c5b3e338f286bb4f6c4c683bcebbe08c8"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "74467e451388ef1f79e22279d2b99791910aed8eb10dda3444ca0a86538e37c5"
+    },
+    {
+      "path": "creators/c0933bf32/index.html",
+      "sha256": "aea927c0799ea029351a093c762d8b3a902f159279e4862d44380469e2bc8aed"
+    },
+    {
+      "path": "creators/c83885040/index.html",
+      "sha256": "bbc231ac46b4d0d239dcbd8409b94a0ff5727dae5e1f4b076b7b880f9dc7c8b1"
+    },
+    {
+      "path": "creators/cd130389f/index.html",
+      "sha256": "74a7a64c7db9a7ddb04b61f449d74cc95ae9a3ee1ab8927042617e3f6f426d41"
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "429530892187e3ffeb7768a3f3b45e168c73edcec867954531215b46ab2e612e"
+    },
+    {
+      "path": "genres/index.html",
+      "sha256": "ba3cd260d17c49c3ef023d07abef02c47742e4b243bb51b2ca4b138985007694"
+    },
+    {
+      "path": "index.html",
+      "sha256": "b2eb2a86320897a83070c2450bf0a7490f5d3014fafc3da0b81fd3c221521495"
+    },
+    {
+      "path": "media/book/index.html",
+      "sha256": "80939ab78472dc6fc4f1ffc5dd49ec241a76cfb8da49c7c03bd6533bc9fe262b"
+    },
+    {
+      "path": "policy/index.html",
+      "sha256": "bd5a64b03f413bb9701aa5f7ba60396417fe62c87b6ef2ef0cbf0319911ea03f"
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "search/index.html",
+      "sha256": "dbf0687ae4d1203162b1b1b4b1e2e7d56bb20250737bedf29fd01e9c241853a6"
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "595f2f38860eac77e4acb57ad14a279bd1ee039d7e77d162e959b09fd9ded26b"
+    },
+    {
+      "path": "sitemap/index.html",
+      "sha256": "57ec3bf5226ca224626d514c5aeeb3891fb960000b8ff3f4a1920bcf2678d77e"
+    },
+    {
+      "path": "spoilers/index.html",
+      "sha256": "227882e9c661ec5f0155b559f7c45d12a20a5fd88106af76aeb2e715d92aa53c"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/arguments/index.html",
+      "sha256": "de299b9c5eb0664beb933b5db722edca4a0bc677fd054e3c1385bc873deea481"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/assumptions/index.html",
+      "sha256": "75eb6b0161e445909aebc4355fc3acc72c4bca7d2c773b734e661335591a09ba"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/audio/voice.mp3",
+      "sha256": "f555098ee5a2115a7ef4796c648949b5616f20b3f66fa03b54096789805fdae8"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/author-context/index.html",
+      "sha256": "c10c375023a42d390a71969c89a6f3a64a53733b127c96757c3b8f9bbbba8a86"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/chronology/index.html",
+      "sha256": "8051e84147a1b46bab298c9b9a9a62d30d7a40409fec4aa2946cc91623b9d605"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/concepts/index.html",
+      "sha256": "38d143d7404d998841aa42b2489fe1bd100824d46b3443cd275e9488f78c5f33"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/criticism/index.html",
+      "sha256": "cb54e9231e968523ed8c2dd37807667148d566cfe52d3042e30adf8ead6463db"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/evidence/index.html",
+      "sha256": "db5dfb9d6c7229943cb314e65ee92810ab4006286b24c7f2dd5dcd7c2f8e6d77"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/index.html",
+      "sha256": "73377d74eb1925c0f3926ef5f690ca2786e7515fd7dae4579a7215c35d308dfc"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/open-questions/index.html",
+      "sha256": "362c794c81c4689c762c7b4a6a6a6a542eeadd7feeb3cbeef760e0e703682303"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/outline/index.html",
+      "sha256": "1b40798a7a7aa5dc0535493dfcb5eccc1e25d77a7e60f4b69881d5b6d402f097"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/sources/index.html",
+      "sha256": "79be34afe24d650ced14f25f589b312f609202e4f8cf942ad34e09baff01c942"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/thesis/index.html",
+      "sha256": "f1c938d14ef8b44391ddc673b2ada2c3e8b0cf99a7456c59373accc30679b105"
+    },
+    {
+      "path": "works/index.html",
+      "sha256": "66e071decdef2623af74de6414849b926f590dc283f98f8f32ac83844ad2d961"
+    }
+  ]
+}
