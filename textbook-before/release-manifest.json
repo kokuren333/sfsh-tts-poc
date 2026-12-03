@@ -1,0 +1,1328 @@
+{
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "404.html",
+      "sha256": "75092061874062a397d0b2027dd91814285a02ef9f708bf4720fe660a1c547d4"
+    },
+    {
+      "path": "about/index.html",
+      "sha256": "aeef256048925e9b511f5a6b391f6b8aaaaaa96257d7bd4fa1ef3196924f8a53"
+    },
+    {
+      "path": "assets/client/filters.js",
+      "sha256": "4185307f5e8d94ac8555a3a8a02988dd49e80782ce72ee70dd7f1e5d1d3f9c0c"
+    },
+    {
+      "path": "assets/client/phase.js",
+      "sha256": "91664f3f15e59c4b1d828dc56bdc4e72e790c7a3a3ebb274621f54fdb7530146"
+    },
+    {
+      "path": "assets/client/search.js",
+      "sha256": "fcaa5bdae25e972b46d1e990db70182e5e887e188305f8dd137aa1895add55c0"
+    },
+    {
+      "path": "assets/client/sort.js",
+      "sha256": "aaecfb12f8f453f0bb75fd92173a7fb70b7a8ea585e8037d4ee37d1b9c8719c0"
+    },
+    {
+      "path": "assets/client/state.js",
+      "sha256": "f640a9d5c28292dec6c9977e216afd1b895a3e258fee991c35324837bf1a53a0"
+    },
+    {
+      "path": "assets/client/tts.css",
+      "sha256": "20701c8a85d8c03c719f3e4d5ae007deec52d4f4d7b12c0f82b0a2f1761388af"
+    },
+    {
+      "path": "assets/client/tts.js",
+      "sha256": "e092a620aa028b6a5d8bd0b7cb331121eca3c3c823f3a05703d2e591cc3d25ee"
+    },
+    {
+      "path": "assets/filter-core.js",
+      "sha256": "7cbe0076b8ccf3870a3c83a3a060ba04911088b4ffaeebc861ea4501196f7ac6"
+    },
+    {
+      "path": "assets/html.js",
+      "sha256": "b2b862836dad5ca41df2343479c4c0cd7da6b41f64bc17e184013accd67c0b2e"
+    },
+    {
+      "path": "assets/kana.js",
+      "sha256": "2ed5704b12b4e672fb06b34cf59b829da449e71a0abe1e683e229c3a45a28a94"
+    },
+    {
+      "path": "assets/pixel/icon-about.png",
+      "sha256": "5a41e7a8ef39317ce0981dd5dec0c9d08ac135945d8d534566ff58425d2ffda3"
+    },
+    {
+      "path": "assets/pixel/icon-chevron-right.png",
+      "sha256": "961bc2acf4a7263d8b2af59a131513ad224cddeda0578cfd039dfc519fc2b924"
+    },
+    {
+      "path": "assets/pixel/icon-external.png",
+      "sha256": "cccf8a94939d1435492a4e701d2c9adfd98d3b37276570e6026d0d72d10ee446"
+    },
+    {
+      "path": "assets/pixel/icon-home.png",
+      "sha256": "e1630226b046f8e67c0d62e5cad05f6d9dbff4ad53417c4f8852fb9f9bb8e30e"
+    },
+    {
+      "path": "assets/pixel/icon-hub.png",
+      "sha256": "39576e9df8e6dd56f612a28b2b4c8284500ea6e8ca54de750ac00cbb6c31bde6"
+    },
+    {
+      "path": "assets/pixel/icon-list.png",
+      "sha256": "ed9e93af99300698ba7d2c9d46c60239225e92bf5e814bd129f030590c2aa3c6"
+    },
+    {
+      "path": "assets/pixel/icon-menu.png",
+      "sha256": "a64ae3642e908348811c4051154fdf675a1d97e0bfc49cb3c97d33a520a29935"
+    },
+    {
+      "path": "assets/pixel/icon-new.png",
+      "sha256": "f63a55764537fe03c5643a13a3ae89533ce4c32adb8407c2a10baf5bbc24ab57"
+    },
+    {
+      "path": "assets/pixel/icon-related.png",
+      "sha256": "579c08d12a804161b9ef0203ca1ffb5877a3d50b30bfa9e75746e68028f006c2"
+    },
+    {
+      "path": "assets/pixel/icon-search.png",
+      "sha256": "aaf84c2f73834b27b42925c38c7954121a0e0170b29847923dd1733c908a1983"
+    },
+    {
+      "path": "assets/pixel/icon-source.png",
+      "sha256": "1623341b112e571d0c8f953e5af69284e16430514a0d957ce6ae5523be5186df"
+    },
+    {
+      "path": "assets/pixel/icon-type.png",
+      "sha256": "d60379b5978aaaff2806dee325895128f4d0169de01adb2312d87d7c23ba5ea1"
+    },
+    {
+      "path": "assets/pixel/logo-header.png",
+      "sha256": "55514678b95b2bb992c64ae37a610a7ecfecd1b7df0dc395060713f44c8cab90"
+    },
+    {
+      "path": "assets/pixel/motif-divider.png",
+      "sha256": "f1329400ad42279d41fa9ae38c908780860aa4b05d759f9770ce380b6b549feb"
+    },
+    {
+      "path": "assets/pixel/motif-header-strip.png",
+      "sha256": "9f1807ef76f247ee97e63ff0109d399b255e94e6c72380143fe857b726b3f7ef"
+    },
+    {
+      "path": "assets/public-types.js",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "assets/search-core.js",
+      "sha256": "efb03bf8ed35fa1012d7fbef48399ee36ed70d0a2d6e2b85ccc29535644f53a8"
+    },
+    {
+      "path": "assets/site.css",
+      "sha256": "cd5d514a06806d64708a72e81f29fe4ee055f423744a356d49669ce1a5cb2606"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "879588ede97b0f3c78c94aa6b59dec7596e9f39d8a55e35cdca44528dc0fa732"
+    },
+    {
+      "path": "creators/c0117ff36/index.html",
+      "sha256": "c406ed720dfa5788e53da495c1315b469586c4e703d9b905b1f7731821a9277b"
+    },
+    {
+      "path": "creators/c06e35d6f/index.html",
+      "sha256": "b88f0e6171633de9b182b62bf3623fec90a09f80d25adfcfe79e6e6f883ac06a"
+    },
+    {
+      "path": "creators/c0933bf32/index.html",
+      "sha256": "aea927c0799ea029351a093c762d8b3a902f159279e4862d44380469e2bc8aed"
+    },
+    {
+      "path": "creators/c0da3d062/index.html",
+      "sha256": "f9ea5072c931e21ea4f3c085f3cae74438e7b8f3209af1e99fd6168a6b3563b0"
+    },
+    {
+      "path": "creators/c0e08e3af/index.html",
+      "sha256": "31ae9df1893f87ab00d6015a549d52c876d62303eb9729d1894c1540b3d9ab40"
+    },
+    {
+      "path": "creators/c1d995f5e/index.html",
+      "sha256": "9f7ff20d0303796c30c85854f8fa938436aab8084c46ede54f773dbac16ebba7"
+    },
+    {
+      "path": "creators/c214c689f/index.html",
+      "sha256": "76a12fb666af675343ce7d46521031ca85c06b9d6c5aca72b45dfd2eceb7b964"
+    },
+    {
+      "path": "creators/c22771dd1/index.html",
+      "sha256": "917c0e405a46587294813eb4970b06a39c83ef1bbca23f76a721cdad2e3eaac0"
+    },
+    {
+      "path": "creators/c24783192/index.html",
+      "sha256": "9979dc88bc5025739df0f9eb0eeb6cbbe57330bda9c9c05dba4e87d4d45b567b"
+    },
+    {
+      "path": "creators/c2be7ab9b/index.html",
+      "sha256": "b161a97515323ca6a4938cd971376730f2c1555ab367d17449234bfd9a9ce1ab"
+    },
+    {
+      "path": "creators/c2db45ba2/index.html",
+      "sha256": "d014326c02c456e278214407b1fbffd2ed2ddf87fba93d4c46acdcac0788d8c4"
+    },
+    {
+      "path": "creators/c3745f431/index.html",
+      "sha256": "8f786565fac0d192cf6235b28bb5790e6defad3fefc6e5fb3068fc7de197707d"
+    },
+    {
+      "path": "creators/c3e28be43/index.html",
+      "sha256": "062c07eafdf59e9b45f9b3f57896589c210cc87fb76cf32f67a03bc3b21dd348"
+    },
+    {
+      "path": "creators/c472f6059/index.html",
+      "sha256": "2c6e48cad1be745e01238a4ef1f7f3187580595c018632baa1eba496e7d828d8"
+    },
+    {
+      "path": "creators/c4a6b27f7/index.html",
+      "sha256": "a9b14a27865709d46a094af3203980bc501d90ad27aa33b058c2f73448a902ec"
+    },
+    {
+      "path": "creators/c4b9983fa/index.html",
+      "sha256": "d3407c6212ae0b7b1974f97bb03833d2b6a8ec6003a6b9252c662a89c1fb7faa"
+    },
+    {
+      "path": "creators/c6898768f/index.html",
+      "sha256": "2d6ad3542334ccdf0183ac76414ae8a12216ee0dc115d1bb99cded25756a87d9"
+    },
+    {
+      "path": "creators/c76191f6a/index.html",
+      "sha256": "e0ce548e9a422c0dc5776827c1cf2a185544603936e057d96b01d58f7bc0c6f5"
+    },
+    {
+      "path": "creators/c83885040/index.html",
+      "sha256": "bbc231ac46b4d0d239dcbd8409b94a0ff5727dae5e1f4b076b7b880f9dc7c8b1"
+    },
+    {
+      "path": "creators/c84b03ed5/index.html",
+      "sha256": "ec21d7325728a9e0b26c3295422a92ff0ccef631bb6ee9b6035d41777f8a4624"
+    },
+    {
+      "path": "creators/c8ae0866c/index.html",
+      "sha256": "ad7c91397dc42445424225fa430bbeb0924254912838156a06e61c7088e30e1d"
+    },
+    {
+      "path": "creators/c9116f886/index.html",
+      "sha256": "0804d4b08264a5fd021a0be924dfeff1689d0eb1f53c6c1a3473a9a79367c5a5"
+    },
+    {
+      "path": "creators/c934b79a5/index.html",
+      "sha256": "8908d5b6ebdf61f023effc2c9658db27ba27bef7dba009ecee303c7b074f8f31"
+    },
+    {
+      "path": "creators/c9c0a8995/index.html",
+      "sha256": "3c75ee1bd27e5a9ceee0e9f36ec0e680ce7b4ce602ed62ebd84993f20d85bb96"
+    },
+    {
+      "path": "creators/ca6d32c73/index.html",
+      "sha256": "45af136d804781ca292b9b962d0265a0be0c712b3d4444c735f9f46b59da80c1"
+    },
+    {
+      "path": "creators/cabb1ebc4/index.html",
+      "sha256": "f0566d49112f07b881d5e652ff6598840cfb641cb188166229757c54d45b5818"
+    },
+    {
+      "path": "creators/cba2c65f6/index.html",
+      "sha256": "2110e9923e6c22c9646863a34f098de0877d8f1b78a88ff6f825e801f03e91ca"
+    },
+    {
+      "path": "creators/cbc7febbe/index.html",
+      "sha256": "a17ad429829f77c92c9a6ea75d6be4f794a433f29b132ea643187c66ad0c6b0d"
+    },
+    {
+      "path": "creators/cc20f272c/index.html",
+      "sha256": "952cf4ccd2dcfaaa022d72b32be1dad5fc20cc8d83835b70e1e5a00ec40ccfce"
+    },
+    {
+      "path": "creators/cc6775ee0/index.html",
+      "sha256": "80137787d8c1d812469fdf0efef5ce887127616eeee07d21859d6e721f0e6c6a"
+    },
+    {
+      "path": "creators/cc71d6675/index.html",
+      "sha256": "ee8c0bd1f611f28866c06003c497a5af50af66898e6b7d2081a8323b3b14d1ac"
+    },
+    {
+      "path": "creators/cd130389f/index.html",
+      "sha256": "74a7a64c7db9a7ddb04b61f449d74cc95ae9a3ee1ab8927042617e3f6f426d41"
+    },
+    {
+      "path": "creators/cd3b19e58/index.html",
+      "sha256": "35d5e00c96e774f93c6d5b4cd4cdb7da185960391f12b7c19045488d34f90007"
+    },
+    {
+      "path": "creators/cd7b72f6d/index.html",
+      "sha256": "000a9065e73212a73cf95c9861e39260d2d81435ca8cef127880d178334a0c18"
+    },
+    {
+      "path": "creators/cd9d7db22/index.html",
+      "sha256": "e3957422e958b59551887318f4124102548b604c0fe742d263ee0b545ed01b1f"
+    },
+    {
+      "path": "creators/cdc7f0998/index.html",
+      "sha256": "f0cff7341f2cad451a3f409ec6d7433122b5c614eb0179e8b475e7bc0c7e992b"
+    },
+    {
+      "path": "creators/cde7712f9/index.html",
+      "sha256": "2b7055e2d3a02a9224ca9772eb4b983340bdab0070b42c9ae0f8399bc6e1c989"
+    },
+    {
+      "path": "creators/ce7856560/index.html",
+      "sha256": "16adbda809302be9efff6b623a7cda5d4edb26b61c8d3ba0533a8ed103019d7f"
+    },
+    {
+      "path": "creators/cf1819017/index.html",
+      "sha256": "0f592b22b40d1847a87a3aa2d97b744b462f65fe5fee2edf45e907a52c698b5a"
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "429530892187e3ffeb7768a3f3b45e168c73edcec867954531215b46ab2e612e"
+    },
+    {
+      "path": "genres/battle/index.html",
+      "sha256": "26593de3dad2e3964c53c91fdb3a0d8cf0cc8fd0eace9d484ac3af46833eb3bd"
+    },
+    {
+      "path": "genres/comedy/index.html",
+      "sha256": "f4e43a3e460510b9de37fa2b8564a5ae70b9b44c950bf93c1756d3c21f5f427d"
+    },
+    {
+      "path": "genres/coming_of_age/index.html",
+      "sha256": "16d7f5ad6bfeaebaa434d03352b1a9965936dfee7f61445b77fc9485c2900ac5"
+    },
+    {
+      "path": "genres/dark_fantasy/index.html",
+      "sha256": "8e8045e44f58d1c483866b84ac7143a5437a12b3fa2ec9c087fea0a2bc71b7bf"
+    },
+    {
+      "path": "genres/fantasy/index.html",
+      "sha256": "7d91330831bb06d1d6f8ccc53dad99ac3a0a12ae2d553a87289b33d689e15cba"
+    },
+    {
+      "path": "genres/historical/index.html",
+      "sha256": "a6c05d6c83ed357548ef16fc75aa7aafd2a4e4f5840fd5f6a174a4059fb4f08e"
+    },
+    {
+      "path": "genres/horror/index.html",
+      "sha256": "0b7363d6ed6c572cce06eda941803e37e60c525188985946f6aedc7466a3f50e"
+    },
+    {
+      "path": "genres/human_drama/index.html",
+      "sha256": "a2ffe536ed4b318bb580138ee969d121111da13b92a491c82555e417b98c01ea"
+    },
+    {
+      "path": "genres/index.html",
+      "sha256": "cba249e9ea6bd98c90a8ecec5e2f92d9a5d8b9994b0baa4c9195f3b979733fd6"
+    },
+    {
+      "path": "genres/mystery/index.html",
+      "sha256": "430fd13d30b6c53984e3d6feee1db003d0677df5d152390d1ca04ae5a07d7ba7"
+    },
+    {
+      "path": "genres/romance/index.html",
+      "sha256": "b4968f5198f1afef32b514fedbfa7434496e1e30a37460a789af43d38554ebf4"
+    },
+    {
+      "path": "genres/sf/index.html",
+      "sha256": "d74841dffc49599574315c052bf440cdfff198c727ef62081f863929ac3d90c4"
+    },
+    {
+      "path": "genres/suspense/index.html",
+      "sha256": "7144df8a63362204d20f0363bb81140c55046aefd181b9761c681983d97fcea0"
+    },
+    {
+      "path": "index.html",
+      "sha256": "bcd9726716f4cdb6500da4a9e788918ed50dc26cdd1b6843c54d60c69f55148d"
+    },
+    {
+      "path": "media/anime/index.html",
+      "sha256": "a6a97cb2d46949abdd0fda28bd8937f2e6d7d28846842e7543c341a784e6cd62"
+    },
+    {
+      "path": "media/book/index.html",
+      "sha256": "9bca706072f6cfd53fda07e93ee34120d46bac1435dc599e2b58e35c7357df43"
+    },
+    {
+      "path": "media/film/index.html",
+      "sha256": "852cdd6ee27d53656242f98a0c2bbea12cc6756494137db1d4762a1f9fe8c0dc"
+    },
+    {
+      "path": "media/manga/index.html",
+      "sha256": "f72ef7809391d70a4e06ff5033262cf810162b29b4d64b257758e3983a40b6cf"
+    },
+    {
+      "path": "media/novel/index.html",
+      "sha256": "d6aa992c97478d8136b1a0bba94bb73d8db00310be27da6f645e57efc9c84243"
+    },
+    {
+      "path": "policy/index.html",
+      "sha256": "bd5a64b03f413bb9701aa5f7ba60396417fe62c87b6ef2ef0cbf0319911ea03f"
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "search/index.html",
+      "sha256": "d8319022476758c29979d52f7ff380347f5e388f57be6fc7926a9936ad9e046d"
+    },
+    {
+      "path": "sitemap/index.html",
+      "sha256": "53bd90ef5b457a0c6a8a3dc455b37ee4b2bec53ffddddef60f2d3ee75ac01867"
+    },
+    {
+      "path": "spoilers/index.html",
+      "sha256": "227882e9c661ec5f0155b559f7c45d12a20a5fd88106af76aeb2e715d92aa53c"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/context/index.html",
+      "sha256": "bce9b3940ee20fd92264669dbba762579e2224af5f884f0ec067935b1f490e5b"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/events/index.html",
+      "sha256": "95386926f2f2dc233aa95fe3f372d20ce151758f95e42a994add6adef16e24db"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/index.html",
+      "sha256": "db177fe55d7e304389e0e5a8ea35057e99639b040192cc85853161b8e4af2e7d"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/interpretations/index.html",
+      "sha256": "4454de4fca55ef59565d626282e7c90f7906a0c4cdc8409e58bfd08847274677"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/matrix/index.html",
+      "sha256": "d4e33bc46133cda19c621df6dca4197856acf73cac2b95cd07c70b308abb002a"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/people/index.html",
+      "sha256": "5f0b49da11a4751702c684609823fc4ad823218b0236ed57a47a86b5b37240d9"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/quiz/index.html",
+      "sha256": "2cb9121472790bfb2d1a850fe6050a3e62aabba82dc28f7fca90ff145390980c"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/relations/index.html",
+      "sha256": "b5c5ced48e5a5a61ee605fabc17a03b5903b0b9963e0c6eb18a4fd3b075babd2"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/reverse-plot/index.html",
+      "sha256": "f70058dabce6a059811ff41996fdc81360f276eeb18bf97decb42bc97681e284"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/sources/index.html",
+      "sha256": "25240b47dc6422c795f66bcb07b582fcc86a5121351f1554d969b794c3213252"
+    },
+    {
+      "path": "works/anime-mahoushoujo-madoka-magika-2011/themes/index.html",
+      "sha256": "af54c82363209824443532e7ab9753917ad082799832097b40e98246b5233830"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/context/index.html",
+      "sha256": "b6a7e357e7a67c027a81c966c9c9e577d3e7c530e838da0178daa9d6804590b4"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/events/index.html",
+      "sha256": "3e0397ed8d66dc22b16a079303cb181620d4270ab9d61a430c6d87b72bd80c8b"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/index.html",
+      "sha256": "a175a7f06db2a7275372fd51a32c4f1c78f2b529623beef6c4041ac7f4f7ee9c"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/interpretations/index.html",
+      "sha256": "62fc6ca45ce9aff4dfbf96072f4e8e72c7b8cc02eca764bda0e28d2374553c6c"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/lain-bunshin-fenretsu/index.html",
+      "sha256": "e43a0c782fa53374ae6bad11df7479f3ad1e558aebb1707dbc56a0235ecf0668"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/matrix/index.html",
+      "sha256": "1d6e5a0b3943824571f5f4e8d54dc073c2f893d71935fa2f6e2467dc4fb9762b"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/people/index.html",
+      "sha256": "ec3912d0edd79edc9ce8d33c71cb75e7eee9f2fd4722be92dc1ed71503bfd7eb"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/quiz/index.html",
+      "sha256": "1a2f38637751f0eb6c382271acbabf31fa26c8fd2fd365563bae89585ee77918"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/relations/index.html",
+      "sha256": "8c0fd326d84ddb46ddee9f59846f77de0fa8a6be81096f749e23d2b6d7fce3f4"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/reverse-plot/index.html",
+      "sha256": "8fa8dfc61cb56df26255a7c4567ba4daa01f0dc19adce3aceff3c87dfcf2df49"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/sources/index.html",
+      "sha256": "d9e190f9a00e346a0b366445825f24077d3ef40d73cf9a69fbcbae906b3ef73d"
+    },
+    {
+      "path": "works/anime-shiriaru-ekusuperimentsu-rein-1998/themes/index.html",
+      "sha256": "79785e0ce0173664036518801bc6824930b14535f7d53299ff4f91f565c10369"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/context/index.html",
+      "sha256": "dc7a62d8e77dbc457c8b353b2d74bc10029f6e02dc09d8d89c943807167181b5"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/dream-omens/index.html",
+      "sha256": "3f0f13f6df78c4333b7cfd59f9be3727a5414ac22c08559fdcded2e0af1634c1"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/events/index.html",
+      "sha256": "9684a794d64aa353326b292a2c40f14e5e0c56b7e3d47e72b98d212667001ead"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/index.html",
+      "sha256": "93fafeda4a0303ae35586a1af56103e4a7d084801ddab12b0fd63b35e645d00c"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/interpretations/index.html",
+      "sha256": "c4f657624530d027ef7e52ca4b2173217de4c2cb2f81aae1512067d4018ce8af"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/matrix/index.html",
+      "sha256": "c43d895d4ec7d35353593f969d41af93fbc3cb2535e12a4ec5ea411f0a15a071"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/people/index.html",
+      "sha256": "d19f2881ffe35bffde7b7f294936b28e3c0640875a8b7d124354fa68c295a786"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/quiz/index.html",
+      "sha256": "1256760fccabbbd8e151a26523f3134217f59036a9547c2ceb1d9ed11b31baf3"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/relations/index.html",
+      "sha256": "b4c2103c4aeb031c5fdd75016c1df7f658df1c7eb8e30302f616ef01c8601e49"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/reverse-plot/index.html",
+      "sha256": "aab890d0ee857761f5654a58133ee746670bf8684823c72bbf473332efe2de3e"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/sources/index.html",
+      "sha256": "86792a6cb59454eab00603f2ad55911acb17337b244849458bfb3a32741c9508"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/textual-versions/index.html",
+      "sha256": "93da31c5e760f2ccbfa93a8b84d7d4eb557ee4166c657743ba616ecd5ebd3292"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/themes/index.html",
+      "sha256": "a2f5837323876e3dbfa78417bd6a292c829f0d045ebf84f0b93e6673257e15f1"
+    },
+    {
+      "path": "works/book-girugameshu-jojishi-1996/versions-and-discovery/index.html",
+      "sha256": "9f5b4679c4ed143844271e788001a94cb22b5d9cd7951fb014a885c8b93c2625"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/arguments/index.html",
+      "sha256": "de299b9c5eb0664beb933b5db722edca4a0bc677fd054e3c1385bc873deea481"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/assumptions/index.html",
+      "sha256": "75eb6b0161e445909aebc4355fc3acc72c4bca7d2c773b734e661335591a09ba"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/author-context/index.html",
+      "sha256": "c10c375023a42d390a71969c89a6f3a64a53733b127c96757c3b8f9bbbba8a86"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/chronology/index.html",
+      "sha256": "8051e84147a1b46bab298c9b9a9a62d30d7a40409fec4aa2946cc91623b9d605"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/concepts/index.html",
+      "sha256": "38d143d7404d998841aa42b2489fe1bd100824d46b3443cd275e9488f78c5f33"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/criticism/index.html",
+      "sha256": "cb54e9231e968523ed8c2dd37807667148d566cfe52d3042e30adf8ead6463db"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/evidence/index.html",
+      "sha256": "db5dfb9d6c7229943cb314e65ee92810ab4006286b24c7f2dd5dcd7c2f8e6d77"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/index.html",
+      "sha256": "471a2f21f765aaa5307672999c93711a52d026bf68f52a0a5e8db1aa8b648c23"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/open-questions/index.html",
+      "sha256": "362c794c81c4689c762c7b4a6a6a6a542eeadd7feeb3cbeef760e0e703682303"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/outline/index.html",
+      "sha256": "1b40798a7a7aa5dc0535493dfcb5eccc1e25d77a7e60f4b69881d5b6d402f097"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/sources/index.html",
+      "sha256": "79be34afe24d650ced14f25f589b312f609202e4f8cf942ad34e09baff01c942"
+    },
+    {
+      "path": "works/book-josei-no-kaihou-1957/thesis/index.html",
+      "sha256": "f1c938d14ef8b44391ddc673b2ada2c3e8b0cf99a7456c59373accc30679b105"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/arguments/index.html",
+      "sha256": "08b3263f74ee5d45b616fb567b581edfa0af4ae361aa97188358c9c6522fa66c"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/assumptions/index.html",
+      "sha256": "2f48e9567a7bea94b107164255268ad70d24288caf754bcd0bbc0caa8439601d"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/author-context/index.html",
+      "sha256": "a36b904e5854888225984e3ef65d4ed298a7967e392d077c6b04310b5d2cd7ed"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/chronology/index.html",
+      "sha256": "0fa5f728a3647d79a1ad2c1ae1a20e0af928a6e82ec71fb0c0ec462e95ff16cc"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/concepts/index.html",
+      "sha256": "beaf96f21fd1baab81b09168f733db80dfbfe4c5fa4a4eb60ce5f15a26987299"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/evidence/index.html",
+      "sha256": "432e13271f514ef76e0f438e8c831531ee7cfd1a387c83d30e922424074d7ae7"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/index.html",
+      "sha256": "5a026b589635687509d3c6ab61cb9c080bcbd0f1b3b30e311681de584cab95b8"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/open-questions/index.html",
+      "sha256": "87581dfb3d7070de9233ecd2ddc781161d7a65f14bb1dba178532cc38d2889cd"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/outline/index.html",
+      "sha256": "5cd796def518613f4ce2f957bafde495318a5669d303af632ae2ef4a12020cf6"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/sources/index.html",
+      "sha256": "502df7bf4e05ad1aa3fb064c131162763b66f400587731c89adc37cc6932e30a"
+    },
+    {
+      "path": "works/book-matagi-doraivu-2026/thesis/index.html",
+      "sha256": "506c897bdfa6acaa891198be21d7837a7d2db23f1c93b0db2c7f6795ff6ad6f8"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/arguments/index.html",
+      "sha256": "281fecdfe901a1cfd98067fa2c7708db86d9ed77d398cf631e0fa1c2a610b2c0"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/assumptions/index.html",
+      "sha256": "3ea4d248661977cd99cf9160110ecf7b706913326e816095ce67001a6397f5af"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/author-context/index.html",
+      "sha256": "04d7fb3126017e6948e68ad0f17b8630b617cc98c90cb4660457d2bee421f066"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/chronology/index.html",
+      "sha256": "1f8421950f8376596a9baa5cba84ce88b770fc8af6557daea51c8727308710c4"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/concepts/index.html",
+      "sha256": "ad49337f703f2301e842253917c0ac210c8401f049cdfd06f707421ec641f436"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/criticism/index.html",
+      "sha256": "6d82cf5b5a6a81463cc8ea56631739fce7a37f9f15d61e8d0b1e629493b28fde"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/evidence/index.html",
+      "sha256": "ff420abd8bf3aecd8a7438fe53d3d3a158a8eba1fd6b5f310e79f35e125211df"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/index.html",
+      "sha256": "80a203811488cd0409a2f206b6ccd096a1ebb9a1e25445ab1d9d12aec082dd2f"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/open-questions/index.html",
+      "sha256": "f5c77dd05debbcdafae52a909d283430a70470e6c2249ee4caa18d83adc71309"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/outline/index.html",
+      "sha256": "761a2215df9d775fbf7f951636f98c1482d08c81e35dfeb4332bfd16c914d0f5"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/sources/index.html",
+      "sha256": "fe84f7225f7db54a1dcc0419782c9d4b60808d7f5623c2bf49e977d4cef9ca98"
+    },
+    {
+      "path": "works/book-nekusasu-jouhou-no-jinruishi-2025/thesis/index.html",
+      "sha256": "936cf1c7238f97e65a0db4f88382f7ccea9bd3523f72ab7bc4a861c9b5d4cb2e"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/arguments/index.html",
+      "sha256": "00fcb6154e4f920121194b8e167b6766371dc3a12ed3f9337729f99b14c695b5"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/assumptions/index.html",
+      "sha256": "4dfa5f9fb50cb7ccba61c4259928c31fcbdcd4183dee34064520fe2378a84276"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/author-context/index.html",
+      "sha256": "596b9cbaf21eb4e690aa9b01a265650636282eaea73d9e014d16781a3d02ef5a"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/concepts/index.html",
+      "sha256": "04eff37f971daedc1baad6ebc8d927d2969ccccb8fde8f0eb153ec3a31975e6d"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/criticism/index.html",
+      "sha256": "3481796c9e1e733e81df9d077d811b40ecf92c2414a9b80815a9de5999d02cf4"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/evidence/index.html",
+      "sha256": "d88055bbb7224647ab875c41ebd3abaab1243e76393a84c077f8239040990ad6"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/index.html",
+      "sha256": "539f2789d53ecc8d0982eeb22dc648d57231aafa6af17ded72bb2085f6fad4fc"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/open-questions/index.html",
+      "sha256": "0b1d6224dcd3e8f9808b64d9b7d9fb3f0aad94ea09d46f35e4ad9aaca833c26f"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/outline/index.html",
+      "sha256": "ec9b97f4e462f81f96f01fad9b3f01e59af211c7eb66926ee2c7cf7b516b90e8"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/sources/index.html",
+      "sha256": "ae437626a9f542799dc945b74caee6419c86e4fc1a5688c41b5e0b9411e458f2"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/theory-evidence-boundary/index.html",
+      "sha256": "7bbdeab8283e890edd2ffddc6fab26c205ce554ff2ea1483954db5bf6450b796"
+    },
+    {
+      "path": "works/book-nou-ha-sekai-o-dou-mite-iru-noka-2022/thesis/index.html",
+      "sha256": "c555ba861026c7766d7340d16e7f937cd419cc4f4827b966d806f56c52390e9a"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/arguments/index.html",
+      "sha256": "d44d8db90e5801a353d719b92e3b7e5d91c0af5a39965a2740b510a55fc12945"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/assumptions/index.html",
+      "sha256": "c444022e52b279432381d85a7a5cf099940dad80a2f5443b2a7614ac4cdb5b1c"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/author-context/index.html",
+      "sha256": "21069ca6c991977066d6e9a313761c70d70bfba24c3e8d7977684c890145b478"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/chronology/index.html",
+      "sha256": "3ca0246e324dd71189ea82928c3e8ecc4b2606bd640dc6024d846ee4f663e1d4"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/concepts/index.html",
+      "sha256": "4dbdd8a4b506ec06072a999e7e054ff81abe4734757e3c60f5c8224c9951e540"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/criticism/index.html",
+      "sha256": "fdda9ca2d296a418bfdb0b96f1b346c3e204a681e23feaf40f46012925e45e3b"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/evidence/index.html",
+      "sha256": "f862cff56f031d9f0e0a7c5ed7264053480575a6969829641db4cda7bf9b1ba0"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/index.html",
+      "sha256": "444561f612846c292538126301905d07b816ebb66abd8685622a0d6620c98a31"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/open-questions/index.html",
+      "sha256": "686a946585dfdf9536f39c02b2debed61e20723eaaa02c70e023ac8eeceaf266"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/outline/index.html",
+      "sha256": "f8690ebce6759ea8b4374289cdfc2e1074c9313a9f945b57c97c3fa9113c3589"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/sources/index.html",
+      "sha256": "ceeeade1ad4fe19e7b69320698e93e5711e551b26afa203fbbb7f9a720de098f"
+    },
+    {
+      "path": "works/book-sapiensu-zenshi-2016/thesis/index.html",
+      "sha256": "902df610e3a823707f6ed9918a3ee3886e90ed446a574d43322a24f4c109f066"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/arguments/index.html",
+      "sha256": "180c4ce9c3f5480c992b180cc271c96bf344ea9ed0ad157413d13170d9ea19a6"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/assumptions/index.html",
+      "sha256": "423cd6878ab38cbd80c5411b31fbcbea2239a03df5f27dbc8404126f2d54c2f8"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/author-context/index.html",
+      "sha256": "9ec1b9e0f150a3d10df9923407594366ef354b6836b9f9220c16166c1a759fa0"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/chronology/index.html",
+      "sha256": "e9071789110515ee2c43e534e9faa1135dddd6e449c0448de2970a0d9b76f15a"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/concepts/index.html",
+      "sha256": "97f12b1b6b4416e17d44ebc2365232346d452ab7ba8e8e4628472d651da24737"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/criticism/index.html",
+      "sha256": "a0a371385fa22a87287b930f217fa1a6e9be0e168fce23d80ae1895bc86a8a6b"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/evidence/index.html",
+      "sha256": "4f1612ca6f31d67141e3e3bdff114c205c60289ed0dff4c1f8ecaea71e116c51"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/index.html",
+      "sha256": "ec2a09eb1ab0b6646dc6cd1329bc2d36d8f11e509ddf264110a348a2afa76269"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/open-questions/index.html",
+      "sha256": "338e82082edb964f8ef232cc75ebd3c4baed82ef295294399b422f6dab0d4666"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/outline/index.html",
+      "sha256": "57d539b4be7e362725ec524766693c88bf9a8a494fd17ec4ee8c598b984a7330"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/sources/index.html",
+      "sha256": "946a1badc240c1bbef75b8d4b2a0b9b205bb617c75971d6119fee8a9b7a3da00"
+    },
+    {
+      "path": "works/book-seibutsu-ha-naze-tanjou-shita-noka-2016/thesis/index.html",
+      "sha256": "6545e8b1496ef0cd143890b4b9828a831008e22c0d322b92e69424302d07ad8b"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/arguments/index.html",
+      "sha256": "a780c1bac30c722feb52ce8e9a69a59492801ea099102f328c23d96e318ed5f7"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/assumptions/index.html",
+      "sha256": "71f0ac8b945781c63353fff2893f7d86fb0b5dfdf1c766c6b3df4f324852a007"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/author-context/index.html",
+      "sha256": "9bcb95866784212c281348004e6cfadf9198a61142fbdd6be8d386898a5603a3"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/chronology/index.html",
+      "sha256": "46447c8c3152e391cb61aa85f75d5b82d238606f06bbdb8ae03038b59ce9134d"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/concepts/index.html",
+      "sha256": "1e9e8bd3ca8b8bb91cdb435666a2fa2034b62b5dff643c666b6ca5850b634be5"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/criticism/index.html",
+      "sha256": "5e4f719e9bab834a8653df0a58159bf00c2ec02bb06a9b7ca1dd35655c48ba3e"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/evidence/index.html",
+      "sha256": "9db4063393309a4de68e25775a67ec4abc0e6428b4da6d3b2cacdf1887a2efec"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/index.html",
+      "sha256": "6163ac8a80971917e8334ea1ade78b0f8ac02aab72e4e9bfa177df1e84b6fd76"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/open-questions/index.html",
+      "sha256": "1eb09a1fb29ad614d562b0e3c2d7497e856cd388aac3149029c91a71ec7b72e4"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/outline/index.html",
+      "sha256": "c65fe85390a734e67751c7072f215b94b4c9212bdbda863b4b97386249ac3166"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/sources/index.html",
+      "sha256": "61fb933e0c09513e6c39f345cde8af23f7982a8fb77bd472c2ed8b3dcf99ec56"
+    },
+    {
+      "path": "works/book-seimei-towa-nanika-1951/thesis/index.html",
+      "sha256": "12a650c6eef269b8ec6095281c54eb544d1176a4af33ddee79c0f61f5d54e946"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/context/index.html",
+      "sha256": "3c714b87363aa1cd7819c26dcc9dcd5b1f706b460a625cc7dff415d0235b9fc7"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/events/index.html",
+      "sha256": "87266505b16c3bb4dbee6c236eea72fcf79ba987e41c432a36cfd6c8d9ecb37f"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/index.html",
+      "sha256": "fa29bbaf7473878883e2c17d8325d06ae11afcbbd88c1d7bf74e1a82d0d17a92"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/interpretations/index.html",
+      "sha256": "80cbd1ea974b6407535e14366344429a084539a53065598dfdc8db57b16ac9c4"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/matrix/index.html",
+      "sha256": "8a9cc66ade2112808f1cc9bf030e14c36dbd570aeded05f1eab047522937ddcb"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/people/index.html",
+      "sha256": "d53cf22b4a96cadeefbe8a08a8e39e26273aa8106531a53a5ad2a16666889fdb"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/quiz/index.html",
+      "sha256": "3f4df9d11f2b1ed8ed86eb4b5d5243752407d37a068909a30814d376334a802b"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/relations/index.html",
+      "sha256": "c6d894a35b862d7c45af21143e13a4c3cb727eeb6ddc3376f48dca9eb6041ca1"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/reverse-plot/index.html",
+      "sha256": "ff545c9ac5d8383256ab009968dc5123d0bef0f2e0800b8dea80b64ad0eca8a1"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/sources/index.html",
+      "sha256": "ba828b20768f93f1768111c7cc703541e738e389a50ce3a02f68928a594e627a"
+    },
+    {
+      "path": "works/film-matorikkusu-1999/themes/index.html",
+      "sha256": "7d5a51da45161d3017e7ae6d69748d81292f49b92c8e6c935b5f28393c5bcb50"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/context/index.html",
+      "sha256": "fff7117f3ef872080d3cbea3de7ae9e082598bb93f3dd6f948bf80fc9785c4b6"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/events/index.html",
+      "sha256": "957a536008bf207d1d998e0b8595d5281e614e047a934ab13488fd403b21c482"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/index.html",
+      "sha256": "fc6324dd758f921b3f9b4e88ce2b7171004a289319b279a147db2c4c2ee2f3e1"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/interpretations/index.html",
+      "sha256": "6fe1d5f08125c3e32b4e9b73e9bafc2854e3c489940c95d2a0eaa0047d690cf6"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/matrix/index.html",
+      "sha256": "9b7838e8b9618fd9ed750db4a9cb7c4df8ed6c32b8b99c80bcf24b4715bc3b10"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/people/index.html",
+      "sha256": "c73fe00586ac9a90d6cf95929483b0fbafed866b6d4e3f445bc8ff0228f0df8b"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/quiz/index.html",
+      "sha256": "d28737d2b709830d8a933c98aa367e606b82056833fdb9993c4b27f671aecc69"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/relations/index.html",
+      "sha256": "6685f80cf11f8cd71de098acc004beeddc54684187e4511e02a7f37a6288199b"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/reverse-plot/index.html",
+      "sha256": "b7d32c04ff4672b42323db9ed882dfa94d1da76517deb0248697d53c35f45bf1"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/sources/index.html",
+      "sha256": "c945ca6460b3c823ff72dd49a873a1558947310f2f7cc39126a379fe8e8a9d2d"
+    },
+    {
+      "path": "works/film-matorikkusu-reboryuushonzu-2003/themes/index.html",
+      "sha256": "4a24c3b41a22ae75ecd48ba26f24ab781df7ae44fad6b80ec2436cff583ce49f"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/context/index.html",
+      "sha256": "a559d4d9adbb68eeecf7ceca7bb337407efc3eef45c1164a03836bd849ff5dd9"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/events/index.html",
+      "sha256": "9adbb99780e810742c0a009b94bda274d4cb4e50ef84956b43e43ced64fc921d"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/index.html",
+      "sha256": "6a1601bfd88a826e2f795a8e51f6fe8ef454bc5fa969c07cc4a3b3cbd95fe9bb"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/interpretations/index.html",
+      "sha256": "70191982ed01bf53d4eed1bd7dc27cbb775e6ffda06f531ceaf358c54b89dbc6"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/matrix/index.html",
+      "sha256": "cead34e190ca1193852b0be63f4dfc00a0b4938bbff9df3e73630fbc06c9119b"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/people/index.html",
+      "sha256": "ad9d7c5e2f3b102f04115c5feb8579bfc39c40743b5573934c0f4354b33790ec"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/quiz/index.html",
+      "sha256": "0700dc34abc55c91ab35e183a41352d09fd902d42e65dc980fb0103d93b5ee36"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/relations/index.html",
+      "sha256": "007dd68d0f51813f1cfdd3a0ce5f8949c891eb8c72752b363704469172e43a00"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/reverse-plot/index.html",
+      "sha256": "955bea6f515620ab9d9ba7b760928d334f32a7807a37c7d5cfd7b238a55025ef"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/sources/index.html",
+      "sha256": "ec9ad14d7b3aec99c98f7afebd9912ea648e317ee5652a23dfd3685be885fc97"
+    },
+    {
+      "path": "works/film-matorikkusu-riroodeddo-2003/themes/index.html",
+      "sha256": "11c9f11dbde143d9a192c75bbb0d0be1e52d1295fef9ae184efc753de08d5bdb"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/context/index.html",
+      "sha256": "ed431ff3ff84432c1b3ff8407224ac002240676226edfec92d01e7a8fdc8d974"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/events/index.html",
+      "sha256": "f8da4b74061e553d68ef31121998883276efcafbbc769e1d60db45a37ceb62e9"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/index.html",
+      "sha256": "d9067839808dd5622917e5140247a8960e64cfc06e117a205c3dcfb4eb8985d9"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/interpretations/index.html",
+      "sha256": "13ed49c7d440ca67ed8b30cc0b4f6067a58a43bedf1ae79e27bf3bf73c2c1b2a"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/matrix/index.html",
+      "sha256": "dbe01328e2dadda890bfff372b7d94972d80657dcff0a3b89337318e83e77019"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/people/index.html",
+      "sha256": "cdbf8d8dc551e9e874b1eed6b2ff6da1c738a7e23c99c73effa1dc88e42fce77"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/quiz/index.html",
+      "sha256": "22652dc80f470b71905de246cbc83c2157b59d48b99c2d1735b4e57218011728"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/relations/index.html",
+      "sha256": "58e17cd1b41bf8cd712f177b33e21b9632ad576e2d2daa931fbac9a59c3a5d3a"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/reverse-plot/index.html",
+      "sha256": "4521d4dbba54b5031811528023e97c83ca3f5fa012218d0c66b9aefc85e51233"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/sources/index.html",
+      "sha256": "f970f8cd6ccb5786e3bb885ed04b18a19062e29a246aa10065e64d1b0c91073e"
+    },
+    {
+      "path": "works/film-sen-to-chihiro-no-kamikakushi-2001/themes/index.html",
+      "sha256": "4f4a65df4ad99b6f53f3e99021053ff921272be7f1e8e2c2c70e4620dee1d0a8"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/context/index.html",
+      "sha256": "c53a43b6ad1bfbafeae2edf3175acb98b0bd4775bd41f1c9f9d486e3c1856e11"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/events/index.html",
+      "sha256": "46946fd4b3f9112bc2d21d5f6a585a2a0ddc9a10062ca9c10fc5571d4b5c462f"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/index.html",
+      "sha256": "2706c2e18ea93d0885f2952d2d636c69381796a236b5b7799518234c6f479789"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/interpretations/index.html",
+      "sha256": "55affa30aeb3f5fbe1205c043ecf8d9fa5f5e219a4f8a6d80ffbdaac0d8a0601"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/matrix/index.html",
+      "sha256": "fa8056f760a15a7817f37e90b5f9e3f38c3ba08bdf6be338047e59d66bb1b8be"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/people/index.html",
+      "sha256": "a30d1adfbffe86909f20a7ed4a843211dda1fa6e40fb7ce4ce392801224dd286"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/quiz/index.html",
+      "sha256": "77b68cf1f871242091233384521ab1f9b9689ca6ef79dad44106f5e0feb0fb6b"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/relations/index.html",
+      "sha256": "45597574bbf050532899c2b3e28ddd4a1fe4c60fa6fe094f05fd8c0e68658074"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/reverse-plot/index.html",
+      "sha256": "a15bd5988e812f3045659a55ea53adf5959138354c9c24805cc0743ca1d7457a"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/sources/index.html",
+      "sha256": "c97b31feced7faee8c2e190b20f413c67836eec0c714036e06e31ba3b606d23c"
+    },
+    {
+      "path": "works/film-urufu-obu-woorusutoriito-2013/themes/index.html",
+      "sha256": "1511b8e0f9f4c433eda49262b1e25253c83e55658daaf99b07600df649175c36"
+    },
+    {
+      "path": "works/index.html",
+      "sha256": "3c5401310785eecc13951fd0087602c31300037dc8ca5a9c502aead14b71f7cb"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/context/index.html",
+      "sha256": "235d33291eac768efe80452da77a96895eda964d3d17521d348b9ee9cc4567d4"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/events/index.html",
+      "sha256": "b368b04ff398e6a2c89892203649c96a2a02f15113922dbb9ac28d91a89b3da9"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/index.html",
+      "sha256": "f684c2d89d2063f5e4b7415a9ce5e69bb82c5a3f842a7e2c16ddbf3a3943f02d"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/interpretations/index.html",
+      "sha256": "65412a621c2725fc10907ed73b3c02dad72d0f0dab737d6bdff5a77ee47da3f2"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/people/index.html",
+      "sha256": "40677c12e5312956ae9a23b4d48324bc2ddb035502bf0c06026803e41965034f"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/quiz/index.html",
+      "sha256": "dedbe03463534e1091ff8e76efa81a6fc9a100c0f4203b1b7452e0649849750d"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/relations/index.html",
+      "sha256": "98ce16097d24050ff941548faaea785e81b2199347486683a8fd94d3c306799e"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/reverse-plot/index.html",
+      "sha256": "85319336e4304993b05bbc22c6cb68fbc75dffd1f0ea27a8e5c3102a4bb01d96"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/sources/index.html",
+      "sha256": "09d13053f7501c91fb6a5ef5e5b035c1cab365e5521fb57b8aa3a28488f02630"
+    },
+    {
+      "path": "works/manga-hantaa-hantaa-1998/themes/index.html",
+      "sha256": "40a1684b0d872c45e899383876d1d87f22ee247a35575d318f8c7f1135633028"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/context/index.html",
+      "sha256": "bdc9512068f64e350773d15a25c941e2a22d3443dffab89e74d5acb534c3bb47"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/events/index.html",
+      "sha256": "0b28bb6f28ab0a359019f89eee2a44c6df09f84a02add092774d3eb3b94baf81"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/glossary-alien-terms/index.html",
+      "sha256": "d624e4aefc7498158bd646b13bb5943f25a06e246605d3366c8708d76a1db114"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/glossary/index.html",
+      "sha256": "b2d20fa5848d12c56f2c0442f15cc69ac6b8082602a9d50f7b733646c5367013"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/index.html",
+      "sha256": "defedf740f8a50f8ce7de60bb0f2d81155abf623db117969dabc86d20fd6546a"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/interpretations/index.html",
+      "sha256": "a5a42defb7750a9e5482c400bba09df17fa44ab1b246fb10074c1c5360ee7f01"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/matrix/index.html",
+      "sha256": "49125638aa39139e7c2166bf98abbc939aae24567f5516c58776cd614a3a636c"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/people/index.html",
+      "sha256": "dc614f86fbf3266682e5b584d477676ff1f761337aa74284026988e37378b189"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/quiz/index.html",
+      "sha256": "7ba0eee8351a6da5894b10f0af71eda8c089903885c04335c5ac970635cc1ecf"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/relations/index.html",
+      "sha256": "4293fc9ec82531f3fe2dfb3c8f98cc0301a097cb0f7664a31b8b2681859a3dfc"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/reverse-plot/index.html",
+      "sha256": "e7f69fdf4c2abf50ed0d2a9f4d4e89a69719e6e810041c09cc8bb22ab9d7813b"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/sources/index.html",
+      "sha256": "e9ff451232fa3e62c7874ea1cfb527ecfacf36ed5029a6c59ea21a6533f7a4ef"
+    },
+    {
+      "path": "works/novel-buraindosaito-2006/themes/index.html",
+      "sha256": "41dba26d3a6c120fb106375c0cfe80daaa82fa369c2a52275659e93e5ffea004"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/arguments/index.html",
+      "sha256": "cc4345ebdaa8057a96a74eac64c12ffde6404acde719d039a872cecb82be57b6"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/assumptions/index.html",
+      "sha256": "012c41f4c32877fa8e0a4cd1591c99ce9be01729ca32ecadca91c40d7a5586c2"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/author-context/index.html",
+      "sha256": "d9851cc73346972ee1046b530d8c363b6a6c287e9a6156c9202bfcaa42bd826e"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/chronology/index.html",
+      "sha256": "5c59f57c6e9c2be5f2e1bdcc025e7035ef206d47b576ccbca121091729058eba"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/concepts/index.html",
+      "sha256": "3ad56a58dd33cf477fd7b98deeee3fd158a07fa74e9353e63ff14ceaf9db90e1"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/criticism/index.html",
+      "sha256": "585ebb9e1912c00e1cee6c10c9d95a621d58241d995bbdbf13744da7d9b911cc"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/evidence/index.html",
+      "sha256": "f6bec21bc144c04e388bdc7feba355a8e2a1cfa15eeba344a7b0690c71e596fe"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/index.html",
+      "sha256": "a81357149775d137ee509ca1d7ecc69a2309e77e0c05896980f4dfadf2080c69"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/open-questions/index.html",
+      "sha256": "0783fdb03ed310d3fb53fcdddad7facd7b2d58fd4e623fea94c650b0423534c2"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/outline/index.html",
+      "sha256": "e097af03c9279fa9248905db0ac55f84513c713561b301ceeb285f0a3aba95c7"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/sources/index.html",
+      "sha256": "55582251317030f2dc07f0af788dd402478655904ac56d55593426daeae464fe"
+    },
+    {
+      "path": "works/novel-homo-deusu-2015/thesis/index.html",
+      "sha256": "0657ca232c228a22d5300ff97221e16874c65e68fbb6fd7abf20351defa3f94e"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/abuse-and-silence/index.html",
+      "sha256": "fc8094058da72b1c335a5173d7f2ff26e008f0a3ef8203c643807ea2f7c27bed"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/author-protagonist-overlap/index.html",
+      "sha256": "030dbd6324f1ff3a140ec994053ed8acae97f8d0de927080f5d9bfa959073b61"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/context/index.html",
+      "sha256": "6b5ff1f3897f48544e7423743f6ab03fd48869e5badc573c847a61bb2637fc88"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/events/index.html",
+      "sha256": "4751e541b932f3af9ac35cffc68084b553ab5a4fde1f30503dc95035e08d17d0"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/index.html",
+      "sha256": "1cdae2c60e1609f7ce668607374b75d99595689e27bf799a90606765932ef10d"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/interpretations/index.html",
+      "sha256": "4abcfc0c1685c0c180c6e358f3e4863e4b77c9248037b08f610a8c67e6aaa589"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/matrix/index.html",
+      "sha256": "d16909d2c5ce175133e182db7f3ff2b0b205183cc847773a420a7ef4c8de9175"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/people/index.html",
+      "sha256": "5dc88637a3adb9dee3c475dc01eed9018d441fcb1322f38e73270efbbea9be90"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/quiz/index.html",
+      "sha256": "5eb6b77b9cebec7f4aa766011a2d0605e4f2cacb56d293df6115ec5517912721"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/relations/index.html",
+      "sha256": "90c9dfc79952746619dda5018ec61cfcab6358cc97c8de16bd55f406444f143d"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/reverse-plot/index.html",
+      "sha256": "fca7b194158b3cb6d2d9409911c0bd5cedac783204e3e62a53951ed9fc725b40"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/sources/index.html",
+      "sha256": "1f49ff82a7a4a9710070bc235588c7f2295d773fad29eb356b4af49a17ba875e"
+    },
+    {
+      "path": "works/novel-ningen-shikkaku-1948/themes/index.html",
+      "sha256": "ed0b8b496dcc9fbf1b751d19717adc2fa8380707756eb4c330fa710e2c1d9220"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/context/index.html",
+      "sha256": "b71816d5b233b9e8a98a0f37a0845d8814a7707f63f648450c1ab79c8fd4eb89"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/events/index.html",
+      "sha256": "5d53a1f2b99d2e359cf1b2f5feb19cdc03ea8cb988cdb54fc328f0d3c64fe656"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/index.html",
+      "sha256": "a6be032985b2fb441b3ee3077cf23adfb18788a11da11e2dee9467af59144b8c"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/interpretations/index.html",
+      "sha256": "b7bf1f266eb0351172daf9edf8ebf4d7c894cef656fd2cfea00640961d5beeb3"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/matrix/index.html",
+      "sha256": "bd491096cc9b03747493fce314965b9aa2d612bbc876e40f4e9613af98ce405a"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/people/index.html",
+      "sha256": "c6a2b8143682a9f382ccde817f59122b7a084d235b0c3964cd7578c279fa29b9"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/quiz/index.html",
+      "sha256": "343092e0f4e230844dd142a23d9c02961cf79736604d9f7541b792bbacfca0c9"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/relations/index.html",
+      "sha256": "b281ea4b03c04cea1a3afee6a724b854a0abb691efe86372dc1e599b7e3ac6c7"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/reverse-plot/index.html",
+      "sha256": "89ed51f35ad505e77480a28de25614e5ff90ca60efab83b741d9e323212dba69"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/sources/index.html",
+      "sha256": "2cb183354b03465ed4f2699f276286f4f126c8240d1a02d183572d536eda50b2"
+    },
+    {
+      "path": "works/novel-yougisha-ekkusu-no-kenshin-2005/themes/index.html",
+      "sha256": "c9736996bc55469ebaf00b7cc171927a81b7b871c37076b3e274cf676959f246"
+    }
+  ]
+}
