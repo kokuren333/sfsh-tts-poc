@@ -1,26 +1,40 @@
 "use strict";
 const REL = "https://github.com/kokuren333/sfsh-yomiage/releases/download/";
+const SOURCES = [
+  { id: "pages", label: "このサイト (Pages)", short: "Pages" },
+  { id: "release", label: "sfsh-yomiage (Release)", short: "Release" },
+];
 const VOICES = {
   mao: {
     label: "まお（デフォルト）",
     artist: "まお (AivisSpeech)",
     cuesUrl: "aivis/cues-mao.json",
-    variants: [
-      { id: "mao-plain", label: "BGMなし (Release)",
-        url: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao.mp3" },
-      { id: "mao-bgm", label: "BGMあり (Release)",
-        url: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao-bgm.mp3" },
+    bgms: [
+      { id: "plain", label: "BGMなし" },
+      { id: "bgm", label: "BGMあり" },
     ],
+    urls: {
+      plain: {
+        pages: "aivis/josei-no-kaihou-mao.mp3",
+        release: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao.mp3",
+      },
+      bgm: {
+        pages: "aivis/josei-no-kaihou-mao-bgm.mp3",
+        release: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao-bgm.mp3",
+      },
+    },
   },
   kokuren: {
     label: "kokuren_3rd",
     artist: "kokuren_3rd (AivisSpeech)",
     cuesUrl: "aivis/cues.json",
-    variants: [
-      { id: "koku-pages", label: "このサイト (Pages)", url: "aivis/josei-no-kaihou.mp3" },
-      { id: "koku-release", label: "sfsh-yomiage (Release)",
-        url: REL + "poc-josei-no-kaihou/josei-no-kaihou.mp3" },
-    ],
+    bgms: null,
+    urls: {
+      plain: {
+        pages: "aivis/josei-no-kaihou.mp3",
+        release: REL + "poc-josei-no-kaihou/josei-no-kaihou.mp3",
+      },
+    },
   },
 };
 const audio = document.getElementById("audio");
@@ -33,10 +47,12 @@ const speedVal = document.getElementById("speedVal");
 const parasEl = document.getElementById("paras");
 const latencyEl = document.getElementById("latency");
 const voiceRow = document.getElementById("voiceRow");
-const variantRow = document.getElementById("variantRow");
+const bgmRow = document.getElementById("bgmRow");
+const sourceRow = document.getElementById("sourceRow");
 let cues = [];
 let curVoice = "mao";
-let curVariant = { mao: 0, kokuren: 0 };
+let curBgm = { mao: "plain", kokuren: "plain" };
+let curSource = { mao: "pages", kokuren: "pages" };
 let loadStart = 0;
 
 const fmt = (s) => {
@@ -47,7 +63,13 @@ const fmt = (s) => {
 
 function currentTrack() {
   const v = VOICES[curVoice];
-  return v.variants[curVariant[curVoice]];
+  const bgmId = curBgm[curVoice];
+  const srcId = curSource[curVoice];
+  const src = SOURCES.find((s) => s.id === srcId);
+  const label = v.bgms
+    ? v.bgms.find((b) => b.id === bgmId).label + " (" + src.short + ")"
+    : src.label;
+  return { url: v.urls[bgmId][srcId], label, source: srcId };
 }
 
 function renderButtons() {
@@ -59,15 +81,29 @@ function renderButtons() {
     b.addEventListener("click", () => { if (key !== curVoice) setVoice(key); });
     voiceRow.appendChild(b);
   });
-  variantRow.innerHTML = "";
-  VOICES[curVoice].variants.forEach((variant, i) => {
-    const b = document.createElement("button");
-    b.textContent = variant.label;
-    b.classList.toggle("active", i === curVariant[curVoice]);
-    b.addEventListener("click", () => {
-      if (i !== curVariant[curVoice]) { curVariant[curVoice] = i; renderButtons(); setSource(true); }
+  bgmRow.innerHTML = "";
+  const bgms = VOICES[curVoice].bgms;
+  bgmRow.style.display = bgms ? "" : "none";
+  if (bgms) {
+    bgms.forEach((bgm) => {
+      const b = document.createElement("button");
+      b.textContent = bgm.label;
+      b.classList.toggle("active", bgm.id === curBgm[curVoice]);
+      b.addEventListener("click", () => {
+        if (bgm.id !== curBgm[curVoice]) { curBgm[curVoice] = bgm.id; renderButtons(); setSource(true); }
+      });
+      bgmRow.appendChild(b);
     });
-    variantRow.appendChild(b);
+  }
+  sourceRow.innerHTML = "";
+  SOURCES.forEach((src) => {
+    const b = document.createElement("button");
+    b.textContent = "配信元: " + src.label;
+    b.classList.toggle("active", src.id === curSource[curVoice]);
+    b.addEventListener("click", () => {
+      if (src.id !== curSource[curVoice]) { curSource[curVoice] = src.id; renderButtons(); setSource(true); }
+    });
+    sourceRow.appendChild(b);
   });
 }
 
@@ -75,6 +111,8 @@ function setSource(keepTime) {
   const wasPlaying = !audio.paused;
   const t = keepTime ? audio.currentTime : 0;
   const track = currentTrack();
+  // Pages配信はリダイレクトが無く速いので先読みを強める。Releaseは従来どおりメタデータのみ。
+  audio.preload = track.source === "pages" ? "auto" : "metadata";
   loadStart = performance.now();
   latencyEl.textContent = track.label + ": 読み込み中…";
   audio.src = track.url;
