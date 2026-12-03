@@ -6,7 +6,7 @@
     },
     {
       "path": "404.html",
-      "sha256": "b9c2fb9c22d4d278efac1a9ba7c4c5a6d26620dfeefd688ae138caedc33e69ef"
+      "sha256": "75092061874062a397d0b2027dd91814285a02ef9f708bf4720fe660a1c547d4"
     },
     {
       "path": "about/index.html",
@@ -38,11 +38,11 @@
     },
     {
       "path": "assets/client/tts.css",
-      "sha256": "282893be24a6698dfab001d476e01491ed568789700448998bdc3a37f0560d2d"
+      "sha256": "c70dbc930d670e318318c3b15383a580c2e133376f6f45966f4eec71d6bc90d5"
     },
     {
       "path": "assets/client/tts.js",
-      "sha256": "81408e30d6d351ef0062c2eda61f72c3d13fe6e536938f2939d82acb550e8196"
+      "sha256": "3fde3297a723d2ddff2327bc8a8cf1b15331b9717c80402199d88aba55314113"
     },
     {
       "path": "assets/filter-core.js",
@@ -126,7 +126,7 @@
     },
     {
       "path": "assets/site.css",
-      "sha256": "1cf5519eb94e76f79308d41d594eed3c5b3e338f286bb4f6c4c683bcebbe08c8"
+      "sha256": "61d9074dad7238ad34b1946f4b78d7d504d8e30529dc26227a98ce921b272175"
     },
     {
       "path": "catalog.json",
@@ -173,10 +173,6 @@
       "sha256": "dbf0687ae4d1203162b1b1b4b1e2e7d56bb20250737bedf29fd01e9c241853a6"
     },
     {
-      "path": "sitemap.xml",
-      "sha256": "595f2f38860eac77e4acb57ad14a279bd1ee039d7e77d162e959b09fd9ded26b"
-    },
-    {
       "path": "sitemap/index.html",
       "sha256": "57ec3bf5226ca224626d514c5aeeb3891fb960000b8ff3f4a1920bcf2678d77e"
     },
@@ -194,7 +190,7 @@
     },
     {
       "path": "works/book-josei-no-kaihou-1957/audio/voice.mp3",
-      "sha256": "f555098ee5a2115a7ef4796c648949b5616f20b3f66fa03b54096789805fdae8"
+      "sha256": "fcbd239df24dc3feda41ce0a7d56d5ead9b5dc97f148b54f56a2de1fb77ab2fc"
     },
     {
       "path": "works/book-josei-no-kaihou-1957/author-context/index.html",
@@ -218,7 +214,7 @@
     },
     {
       "path": "works/book-josei-no-kaihou-1957/index.html",
-      "sha256": "73377d74eb1925c0f3926ef5f690ca2786e7515fd7dae4579a7215c35d308dfc"
+      "sha256": "0b048dc1178bb239100cf60f2e05ce29e1b2b8f4d0c539b05a89ef999fa6ace1"
     },
     {
       "path": "works/book-josei-no-kaihou-1957/open-questions/index.html",
