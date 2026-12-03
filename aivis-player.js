@@ -5,34 +5,22 @@ const SOURCES = [
   { id: "release", label: "sfsh-yomiage (Release)", short: "Release" },
 ];
 const VOICES = {
-  mao: {
-    label: "まお（デフォルト）",
-    artist: "まお (AivisSpeech)",
-    cuesUrl: "aivis/cues-mao.json",
+  kokuren: {
+    label: "kokuren_3rd",
+    artist: "kokuren_3rd (AivisSpeech)",
+    cuesUrl: "aivis/cues.json",
     bgms: [
       { id: "plain", label: "BGMなし" },
       { id: "bgm", label: "BGMあり" },
     ],
     urls: {
       plain: {
-        pages: "aivis/josei-no-kaihou-mao.mp3",
-        release: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao.mp3",
-      },
-      bgm: {
-        pages: "aivis/josei-no-kaihou-mao-bgm.mp3",
-        release: REL + "poc-josei-no-kaihou-mao/josei-no-kaihou-mao-bgm.mp3",
-      },
-    },
-  },
-  kokuren: {
-    label: "kokuren_3rd",
-    artist: "kokuren_3rd (AivisSpeech)",
-    cuesUrl: "aivis/cues.json",
-    bgms: null,
-    urls: {
-      plain: {
         pages: "aivis/josei-no-kaihou.mp3",
         release: REL + "poc-josei-no-kaihou/josei-no-kaihou.mp3",
+      },
+      bgm: {
+        pages: "aivis/josei-no-kaihou-bgm.mp3",
+        release: REL + "poc-josei-no-kaihou-bgm/josei-no-kaihou-bgm.mp3",
       },
     },
   },
@@ -50,9 +38,9 @@ const voiceRow = document.getElementById("voiceRow");
 const bgmRow = document.getElementById("bgmRow");
 const sourceRow = document.getElementById("sourceRow");
 let cues = [];
-let curVoice = "mao";
-let curBgm = { mao: "plain", kokuren: "plain" };
-let curSource = { mao: "pages", kokuren: "pages" };
+let curVoice = "kokuren";
+let curBgm = { kokuren: "plain" };
+let curSource = { kokuren: "pages" };
 let loadStart = 0;
 
 // Report an init/step failure into #latency so it is visible in a screenshot.

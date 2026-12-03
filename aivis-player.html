@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>女性の解放 — AivisSpeech 読み上げ PoC プレイヤー</title>
 <script>
-  // Error surfacing (player v3): registered BEFORE the main script so any
+  // Error surfacing (player v4): registered BEFORE the main script so any
   // init failure in the main script is visible in #latency (e.g. in a screenshot).
   window.addEventListener('error', function (e) {
     try {
@@ -42,7 +42,7 @@
 </head>
 <body>
 <h1>女性の解放（J.S.ミル）— トップページ読み上げ</h1>
-<div class="sub">AivisSpeech で事前生成した MP3（32kbps mono）を再生する音楽プレイヤー型 PoC。デフォルトの声は「まお」。Web Speech 経路は使わない。</div>
+<div class="sub">AivisSpeech で事前生成した MP3（32kbps mono）を再生する音楽プレイヤー型 PoC。声は kokuren_3rd。Web Speech 経路は使わない。</div>
 
 <div class="srcrow" id="voiceRow" role="group" aria-label="声の選択"></div>
 <div class="srcrow" id="bgmRow" role="group" aria-label="BGMの選択"></div>
@@ -62,12 +62,12 @@
 
 <div id="paras"></div>
 
-<p class="credit">音声: AivisSpeech Engine 1.3.0 で生成。まお（ノーマル）は GPU バッチ合成、kokuren_3rd（ノーマル）は CPU 合成。読みは SFSH のかなデータ（Haiku 生成）で固定し、イントネーションはエンジン推定。BGMあり版は「Glass Weather」（BiimSlideMaker）をループで −22dB に敷いたもの。段落をタップするとその位置から再生します。ロック画面・バックグラウンドでは Media Session 経由で操作できます。</p>
+<p class="credit">音声: AivisSpeech Engine 1.3.0 で生成（kokuren_3rd ノーマル、CPU 合成）。読みは SFSH のかなデータ（Haiku 生成）で固定し、イントネーションはエンジン推定。BGMあり版は「Glass Weather」（BiimSlideMaker）を2秒クロスフェードでループし、HPF 90Hz と 2.5kHz −3dB（Q0.8）の EQ をかけ、ナレーション（−16 LUFS 目標）に対して −15dB（−31 LUFS）で敷いた静的ミックス（最終 −18.22 LUFS / TP −1.38 dBTP）。段落をタップするとその位置から再生します。ロック画面・バックグラウンドでは Media Session 経由で操作できます。</p>
 
-<p class="credit">player v3</p>
+<p class="credit">player v4</p>
 
 <audio id="audio" preload="metadata"></audio>
 <!-- Cache-busting: bump the ?v= version on EVERY aivis-player.js change, and keep it in sync with the "player vN" stamp above. GitHub Pages serves max-age=600, so an unversioned script can be mixed with newer HTML. -->
-<script src="aivis-player.js?v=3"></script>
+<script src="aivis-player.js?v=4"></script>
 </body>
 </html>
