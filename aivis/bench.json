@@ -1,0 +1,29 @@
+{
+ "cpu_par4": {
+  "wall_sec": 103.17,
+  "audio_sec": 281.02,
+  "rtf": 0.367
+ },
+ "cpu_par8": {
+  "wall_sec": 99.06,
+  "audio_sec": 280.63,
+  "rtf": 0.353
+ },
+ "gpu_seq": {
+  "wall_sec": 12.96,
+  "audio_sec": 280.97,
+  "rtf": 0.046
+ },
+ "cpu_seq": {
+  "wall_sec": 103.03,
+  "audio_sec": 281.12,
+  "rtf": 0.366,
+  "note": "bench1.log run, warm engine"
+ },
+ "gpu_flag_no_cuda_libs": {
+  "wall_sec": 104.06,
+  "audio_sec": 280.88,
+  "rtf": 0.37,
+  "note": "--use_gpu but CUDA provider failed to load (libcublasLt.so.12 missing); silent CPU fallback"
+ }
+}

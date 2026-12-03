@@ -1,0 +1,92 @@
+{
+ "total_synth_wall_sec": 97.83,
+ "total_audio_sec": 289.3,
+ "rtf": 0.338,
+ "per_paragraph": [
+  {
+   "index": 0,
+   "synth_sec": 1.54,
+   "audio_sec": 5.19
+  },
+  {
+   "index": 1,
+   "synth_sec": 4.98,
+   "audio_sec": 15.97
+  },
+  {
+   "index": 2,
+   "synth_sec": 7.24,
+   "audio_sec": 21.46
+  },
+  {
+   "index": 3,
+   "synth_sec": 3.96,
+   "audio_sec": 13.51
+  },
+  {
+   "index": 4,
+   "synth_sec": 1.58,
+   "audio_sec": 5.88
+  },
+  {
+   "index": 5,
+   "synth_sec": 5.8,
+   "audio_sec": 17.85
+  },
+  {
+   "index": 6,
+   "synth_sec": 11.25,
+   "audio_sec": 29.94
+  },
+  {
+   "index": 7,
+   "synth_sec": 1.6,
+   "audio_sec": 5.75
+  },
+  {
+   "index": 8,
+   "synth_sec": 7.45,
+   "audio_sec": 22.18
+  },
+  {
+   "index": 9,
+   "synth_sec": 2.91,
+   "audio_sec": 10.05
+  },
+  {
+   "index": 10,
+   "synth_sec": 1.83,
+   "audio_sec": 6.11
+  },
+  {
+   "index": 11,
+   "synth_sec": 11.53,
+   "audio_sec": 26.5
+  },
+  {
+   "index": 12,
+   "synth_sec": 12.43,
+   "audio_sec": 31.78
+  },
+  {
+   "index": 13,
+   "synth_sec": 1.21,
+   "audio_sec": 4.11
+  },
+  {
+   "index": 14,
+   "synth_sec": 8.95,
+   "audio_sec": 25.16
+  },
+  {
+   "index": 15,
+   "synth_sec": 3.97,
+   "audio_sec": 13.2
+  },
+  {
+   "index": 16,
+   "synth_sec": 9.55,
+   "audio_sec": 26.67
+  }
+ ]
+}

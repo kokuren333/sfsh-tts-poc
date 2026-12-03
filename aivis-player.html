@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女性の解放 — AivisSpeech 読み上げ PoC プレイヤー</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 760px; padding: 16px; line-height: 1.7; }
+  h1 { font-size: 1.25rem; margin: 8px 0 2px; }
+  .sub { color: #888; font-size: .85rem; margin-bottom: 12px; }
+  .srcrow { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+  .srcrow button { padding: 6px 12px; border-radius: 999px; border: 1px solid #9996; background: transparent; cursor: pointer; font-size: .85rem; }
+  .srcrow button.active { background: #4a7dff; color: #fff; border-color: #4a7dff; }
+  .latency { font-size: .8rem; color: #888; min-height: 1.2em; }
+  .controls { position: sticky; top: 0; background: Canvas; padding: 12px 0 8px; border-bottom: 1px solid #9994; z-index: 2; }
+  .row { display: flex; align-items: center; gap: 10px; }
+  #playBtn { width: 52px; height: 52px; border-radius: 50%; border: none; background: #4a7dff; color: #fff; font-size: 1.3rem; cursor: pointer; flex: none; }
+  #seek { flex: 1; }
+  .time { font-variant-numeric: tabular-nums; font-size: .85rem; white-space: nowrap; }
+  .speedrow { margin-top: 8px; font-size: .85rem; }
+  .speedrow input { vertical-align: middle; width: 180px; }
+  #paras p { margin: 0; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+  #paras p:hover { background: #9992; }
+  #paras p.current { background: #4a7dff30; }
+  #paras p.heading { font-weight: 700; margin-top: 10px; }
+  .credit { color: #888; font-size: .8rem; margin-top: 20px; }
+</style>
+</head>
+<body>
+<h1>女性の解放（J.S.ミル）— トップページ読み上げ</h1>
+<div class="sub">AivisSpeech（kokuren_3rd）で事前生成した MP3（32kbps mono）を再生する音楽プレイヤー型 PoC。Web Speech 経路は使わない。</div>
+
+<div class="srcrow" role="group" aria-label="音声の配信元">
+  <button id="srcPages" class="active">配信元: このサイト (Pages)</button>
+  <button id="srcRelease">配信元: sfsh-yomiage (Release)</button>
+</div>
+<div class="latency" id="latency"></div>
+
+<div class="controls">
+  <div class="row">
+    <button id="playBtn" aria-label="再生/一時停止">▶</button>
+    <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="シーク">
+    <span class="time"><span id="cur">0:00</span> / <span id="tot">0:00</span></span>
+  </div>
+  <div class="speedrow">
+    速度 <input id="speed" type="range" min="0.5" max="2" step="0.05" value="1"> <span id="speedVal">1.00×</span>
+  </div>
+</div>
+
+<div id="paras"></div>
+
+<p class="credit">音声: AivisSpeech Engine 1.3.0 / kokuren_3rd（ノーマル）で生成。読みは SFSH のかなデータ（Haiku 生成）で固定し、イントネーションはエンジン推定。段落をタップするとその位置から再生します。ロック画面・バックグラウンドでは Media Session 経由で操作できます。</p>
+
+<audio id="audio" preload="metadata"></audio>
+<script src="aivis-player.js"></script>
+</body>
+</html>

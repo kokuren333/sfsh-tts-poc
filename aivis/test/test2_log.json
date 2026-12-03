@@ -1,0 +1,18 @@
+{
+ "raw_reading": "ホンヤクワオオウチヒョオエトオオウチセツコデス.",
+ "raw_wav_bytes": 216340,
+ "numbers_reading_engine": "草稿は1860〜61年に執筆され、1869年に刊行されました。",
+ "numbers_reading_kana_input": "そうこうは1860から61ねんにしっぴつされ、1869ねんにかんこうされました",
+ "dict_add_status": 200,
+ "dict_uuid": null,
+ "kana_input_reading": "ほんやくはおおうちへいべえとおおうちせつこです",
+ "kana_wav_bytes": 211218,
+ "kana_notation_built": "ホンヤクワオ'オウチ/ヒョ'オエト/オ'オウチ/セ'ツコデス.",
+ "is_kana_with_marks_status": 200,
+ "is_kana_with_marks_error": "{\"detail\":{\"text\":\"判別できない読み仮名があります: .\",\"error_name\":\"UNKNOWN_TEXT\",\"error_args\":{\"text\":\".\"}}}",
+ "dict_add_body": "\"a91054ad-bafa-4627-81dd-f3ad83f587d9\"",
+ "dict_reading": "ホンヤクワオオウチヘイベエトオオウチセツコデス.",
+ "dict_wav_bytes": 217364,
+ "dict_delete_status": 204,
+ "is_kana_roundtrip_reading": "ホンヤクワオオウチヒョオエトオオウチセツコデス"
+}

@@ -160,3 +160,47 @@ ai-server (Ubuntu, 32 cores) 上でビルド:
   onnxruntime の wasmPaths を解決するため)
 - ホスト側に gcc が無い環境だったため、ビルドスクリプト用の `cc` として
   `zig cc -target x86_64-linux-gnu` を使用。cmake はバイナリ配布、generator は Ninja。
+
+---
+
+## AivisSpeech 事前生成 + 音楽プレイヤー PoC (2026-12-03 追加)
+
+方針転換 (Ren 決定): ブラウザ内合成ではなく、**ビルド時に AivisSpeech で読み上げ音声を
+事前生成し、軽量 MP3 を静的配信 + 音楽プレイヤー型 UI でバックグラウンド再生**する。
+
+- プレイヤー: [aivis-player.html](https://kokuren333.github.io/sfsh-tts-poc/aivis-player.html)
+  - 再生/一時停止、シーク、段落リスト (現在段落ハイライト + タップでジャンプ)、
+    速度スライダー (0.5–2.0×、preservesPitch)、Media Session (ロック画面操作) 対応
+  - 配信元トグル: このサイト (Pages) 直置き / sfsh-yomiage の GitHub Release アセット
+- 対象: SFSH『女性の解放』トップページ (要旨ページ) 全17段落
+- 生成: ai-server の AivisSpeech Engine 1.3.0 (CPU) / kokuren_3rd ノーマル (style 1069147200)
+  - 読みは SFSH の kana.json (Haiku 生成) を入力し固定、イントネーションはエンジン推定
+    (`/audio_query` にかな文を渡す経路。`/accent_phrases?is_kana=true` はアクセント記号
+    付きカナ表記が必須で、記号なしのかなデータでは ACCENT_NOTFOUND になることを実測)
+  - 実測: 音声 289.3 秒 / 合成 wall 97.8 秒 (RTF 0.338, CPU 逐次) / MP3 (32kbps mono) 1,157,708 bytes
+  - 段落キュー: `aivis/cues.json`、生成ログ: `aivis/synth_log.json`
+- 読み修正の検証 (`aivis/test/` に試聴用 WAV):
+  - エンジン素読みでは「大内兵衛」が「オオウチヒョオエ」になった (a_raw_text.wav)
+  - ユーザー辞書 (`/user_dict_word`、クエリパラメータ形式) に
+    大内兵衛=オオウチヘイベエ を登録すると読みが変わることを確認 (b_user_dict.wav)
+  - かな入力経路では読みがそのまま固定される (c_kana_input.wav)
+
+### ベンチマーク (同じ17段落・音声約281秒分、`aivis/bench.json`)
+
+| 条件 | wall | RTF |
+|---|---|---|
+| CPU 逐次 (port 10101) | 103.0s | 0.366 |
+| CPU 並行4リクエスト | 103.2s | 0.367 |
+| CPU 並行8リクエスト | 99.1s | 0.353 |
+| `--use_gpu` だが CUDA ライブラリ無し (10102) | 104.1s | 0.370 |
+| **GPU (RTX 3080, CUDA ライブラリ追加後) 逐次** | **13.0s** | **0.046** |
+
+- 公式リリース (1.3.0 / 1.4.0-dev) に GPU 専用 Linux ビルドは無く、Linux-x64 単一
+  ビルドの `--use_gpu` フラグで切り替える。ただし CUDA ランタイム
+  (libcublasLt.so.12 等) が別途必要で、無いと警告だけで CPU にフォールバックする
+  (速度も CPU と同一になる)。ai-server では PyPI の nvidia-*-cu12 パッケージを
+  `uv pip install --target` で置き LD_LIBRARY_PATH で読ませて GPU 推論を確認
+  (GPU メモリ使用 852MiB)。
+- CPU エンジンは同時リクエストを内部で直列処理するため、並行化しても速くならない。
+  並行で詰めたい場合はエンジン自体を複数プロセス立てる必要がある。
+  GPU なら1プロセスで約8倍速 (RTF 0.046)。
