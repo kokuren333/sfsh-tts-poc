@@ -51,14 +51,16 @@ SFSH の記事をずんだもんの声で合成・再生します。サーバー
 </div>
 <p id="status">未初期化</p>
 <div id="blockerNote" class="poc" style="display:none; background:#fdecea; border-color:#d88;">
-  <strong>判明した制約 (2026-12-03 実測):</strong>
+  <strong>判明した制約 (2026-12-03 実測・再調査済み):</strong>
   エンジン本体・辞書・シンセサイザの初期化までは動作しますが、音声モデル (0.vvm) の
   読み込みで失敗します。VOICEVOX の配布モデルは <code>vv_bin</code> という独自形式で、
   その復号は VOICEVOX がパッチした ONNX Runtime 本体側の機能
   (<code>session.use_vv_bin</code>) に依存します。ブラウザ向けの onnxruntime-web
   (公式 npm 版) にはそのパッチが含まれておらず、また WASM 版のパッチ済み
   onnxruntime は VOICEVOX からも有志からも公開されていません。
-  そのため現行構成では、ずんだもんを含む実音声モデルの合成はできません。
+  再調査で、ONNX 形式のモデルであれば非公式スタックでもブラウザ内合成が
+  できること (ダミーモデルで実測) は確認しましたが、現在の配布モデルは
+  vv_bin 形式のみのため、ずんだもんを含む実音声モデルの合成はできません。
   (モデルの逆解析による変換は、音声モデル利用規約で禁止されているため行いません。)
 </div>
 
