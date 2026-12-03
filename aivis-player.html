@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>女性の解放 — AivisSpeech 読み上げ PoC プレイヤー</title>
+<script>
+  // Error surfacing (player v3): registered BEFORE the main script so any
+  // init failure in the main script is visible in #latency (e.g. in a screenshot).
+  window.addEventListener('error', function (e) {
+    try {
+      var el = document.getElementById('latency');
+      if (el) {
+        var msg = (e && e.message) ? e.message : String(e);
+        el.textContent = 'エラー: ' + msg;
+      }
+    } catch (_) { /* never let the error handler itself throw */ }
+  });
+</script>
 <style>
   :root { color-scheme: light dark; }
   body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 760px; padding: 16px; line-height: 1.7; }
@@ -51,7 +64,10 @@
 
 <p class="credit">音声: AivisSpeech Engine 1.3.0 で生成。まお（ノーマル）は GPU バッチ合成、kokuren_3rd（ノーマル）は CPU 合成。読みは SFSH のかなデータ（Haiku 生成）で固定し、イントネーションはエンジン推定。BGMあり版は「Glass Weather」（BiimSlideMaker）をループで −22dB に敷いたもの。段落をタップするとその位置から再生します。ロック画面・バックグラウンドでは Media Session 経由で操作できます。</p>
 
+<p class="credit">player v3</p>
+
 <audio id="audio" preload="metadata"></audio>
-<script src="aivis-player.js"></script>
+<!-- Cache-busting: bump the ?v= version on EVERY aivis-player.js change, and keep it in sync with the "player vN" stamp above. GitHub Pages serves max-age=600, so an unversioned script can be mixed with newer HTML. -->
+<script src="aivis-player.js?v=3"></script>
 </body>
 </html>

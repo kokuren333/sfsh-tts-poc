@@ -55,6 +55,19 @@ let curBgm = { mao: "plain", kokuren: "plain" };
 let curSource = { mao: "pages", kokuren: "pages" };
 let loadStart = 0;
 
+// Report an init/step failure into #latency so it is visible in a screenshot.
+function reportError(where, e) {
+  try {
+    const msg = (e && e.message) ? e.message : String(e);
+    latencyEl.textContent = "エラー (" + where + "): " + msg;
+  } catch (_) { /* never let reporting itself throw */ }
+}
+
+// Run one init step; a failure is reported but does not stop the other steps.
+function guard(where, fn) {
+  try { fn(); } catch (e) { reportError(where, e); }
+}
+
 const fmt = (s) => {
   if (!isFinite(s)) return "0:00";
   s = Math.max(0, Math.floor(s));
@@ -125,11 +138,13 @@ function setSource(keepTime) {
     if (wasPlaying) audio.play();
   });
   if ("mediaSession" in navigator) {
-    navigator.mediaSession.metadata = new MediaMetadata({
-      title: "女性の解放 — トップページ読み上げ",
-      artist: VOICES[curVoice].artist,
-      album: "SFSH 読み上げ PoC",
-    });
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: "女性の解放 — トップページ読み上げ",
+        artist: VOICES[curVoice].artist,
+        album: "SFSH 読み上げ PoC",
+      });
+    } catch (e) { /* MediaMetadata may be unavailable in some WebViews */ }
   }
 }
 
@@ -144,15 +159,23 @@ function loadCues() {
       p.addEventListener("click", () => { audio.currentTime = c.start; audio.play(); });
       parasEl.appendChild(p);
     });
-  });
+  }).catch((e) => reportError("loadCues", e));
 }
 
 function setVoice(key) {
   curVoice = key;
-  renderButtons();
-  loadCues();
-  setSource(false);
+  guard("renderButtons", renderButtons);
+  guard("loadCues", loadCues);
+  guard("setSource", () => setSource(false));
 }
+
+audio.addEventListener("error", () => {
+  const code = (audio.error && typeof audio.error.code !== "undefined") ? audio.error.code : "unknown";
+  const url = audio.currentSrc || audio.src || "(no src)";
+  try {
+    latencyEl.textContent = "音声の読み込みに失敗しました: " + url + " (error code: " + code + ")";
+  } catch (_) { /* never let reporting itself throw */ }
+});
 
 playBtn.addEventListener("click", () => { audio.paused ? audio.play() : audio.pause(); });
 audio.addEventListener("play", () => { playBtn.textContent = "⏸"; });
@@ -195,20 +218,30 @@ audio.addEventListener("timeupdate", () => {
 });
 
 if ("mediaSession" in navigator) {
-  navigator.mediaSession.setActionHandler("play", () => audio.play());
-  navigator.mediaSession.setActionHandler("pause", () => audio.pause());
-  navigator.mediaSession.setActionHandler("seekto", (d) => {
-    if (d.fastSeek && "fastSeek" in audio) audio.fastSeek(d.seekTime);
-    else audio.currentTime = d.seekTime;
-  });
-  navigator.mediaSession.setActionHandler("seekbackward", (d) => {
-    audio.currentTime = Math.max(0, audio.currentTime - (d.seekOffset || 10));
-  });
-  navigator.mediaSession.setActionHandler("seekforward", (d) => {
-    audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + (d.seekOffset || 10));
-  });
+  // Defensive: in WKWebView (Muse app in-app browser) setActionHandler can
+  // throw for some actions; one failure must not kill the remaining handlers
+  // or the player init below.
+  const setHandler = (action, handler) => {
+    try { navigator.mediaSession.setActionHandler(action, handler); }
+    catch (e) { reportError("mediaSession:" + action, e); }
+  };
+  try {
+    setHandler("play", () => audio.play());
+    setHandler("pause", () => audio.pause());
+    setHandler("seekto", (d) => {
+      if (d.fastSeek && "fastSeek" in audio) audio.fastSeek(d.seekTime);
+      else audio.currentTime = d.seekTime;
+    });
+    setHandler("seekbackward", (d) => {
+      audio.currentTime = Math.max(0, audio.currentTime - (d.seekOffset || 10));
+    });
+    setHandler("seekforward", (d) => {
+      audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + (d.seekOffset || 10));
+    });
+  } catch (e) { reportError("mediaSession", e); }
 }
 
-renderButtons();
-loadCues();
-setSource(false);
+// Guarded init: a failure in one step must not prevent the others.
+guard("renderButtons", renderButtons);
+guard("loadCues", loadCues);
+guard("setSource", () => setSource(false));
