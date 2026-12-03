@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SFSH × VOICEVOX Core WASM 読み上げ PoC (ずんだもん)</title>
+<script src="coi-serviceworker.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "onnxruntime-web": "./onnxruntime/ort.all.min.mjs",
+    "onnxruntime-web/all": "./onnxruntime/ort.all.min.mjs"
+  }
+}
+</script>
+<script src="jszip.min.js"></script>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", sans-serif; margin: 16px; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.2rem; }
+  .poc { background: #fff3cd; border: 1px solid #e0c96a; padding: 8px 12px; border-radius: 8px; font-size: 0.9rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; }
+  button { font-size: 1rem; padding: 8px 14px; border-radius: 8px; border: 1px solid #888; background: #f5f5f5; }
+  button:disabled { opacity: 0.45; }
+  #status { font-size: 0.9rem; color: #444; min-height: 1.5em; }
+  .speed { display: flex; align-items: center; gap: 8px; }
+  input[type="range"] { width: 180px; }
+  ol#paragraphs { padding-left: 1.4em; }
+  ol#paragraphs li { margin: 0.35em 0; padding: 4px 6px; border-radius: 6px; cursor: pointer; }
+  ol#paragraphs li.playing { background: #ffe08a; }
+  details { margin-top: 18px; }
+  pre#metrics { font-size: 0.72rem; background: #f6f6f6; padding: 10px; overflow: auto; max-height: 320px; }
+  footer { margin-top: 28px; border-top: 1px solid #ccc; padding-top: 10px; font-size: 0.85rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>SFSH 読み上げ PoC — VOICEVOX Core (WASM) × ずんだもん</h1>
+<p class="poc">これは検証用 PoC です。ブラウザ内で VOICEVOX Core (WebAssembly) を動かし、
+SFSH の記事をずんだもんの声で合成・再生します。サーバーでの音声生成は行っていません。</p>
+
+<div class="controls">
+  <button id="initBtn">1. エンジンを初期化</button>
+  <button id="playBtn" disabled>2. 最初から再生</button>
+  <button id="playFromBtn" disabled>途中から再生</button>
+  <button id="stopBtn" disabled>停止</button>
+</div>
+<div class="controls speed">
+  <label for="speed">速度</label>
+  <input type="range" id="speed" min="0.5" max="2.0" step="0.05" value="1.0">
+  <span id="speedVal">1.00x</span>
+  <span style="font-size:0.8rem;color:#666">(再生中の段落は playbackRate、以降の段落は Core の speedScale で再合成)</span>
+</div>
+<p id="status">未初期化</p>
+<div id="blockerNote" class="poc" style="display:none; background:#fdecea; border-color:#d88;">
+  <strong>判明した制約 (2026-12-03 実測):</strong>
+  エンジン本体・辞書・シンセサイザの初期化までは動作しますが、音声モデル (0.vvm) の
+  読み込みで失敗します。VOICEVOX の配布モデルは <code>vv_bin</code> という独自形式で、
+  その復号は VOICEVOX がパッチした ONNX Runtime 本体側の機能
+  (<code>session.use_vv_bin</code>) に依存します。ブラウザ向けの onnxruntime-web
+  (公式 npm 版) にはそのパッチが含まれておらず、また WASM 版のパッチ済み
+  onnxruntime は VOICEVOX からも有志からも公開されていません。
+  そのため現行構成では、ずんだもんを含む実音声モデルの合成はできません。
+  (モデルの逆解析による変換は、音声モデル利用規約で禁止されているため行いません。)
+</div>
+
+<h2 id="workTitle">読み込み中…</h2>
+<ol id="paragraphs"></ol>
+
+<details>
+  <summary>計測データ (metrics)</summary>
+  <pre id="metrics">{}</pre>
+</details>
+
+<footer>
+  <p>音声: VOICEVOX:ずんだもん</p>
+  <p>エンジン: VOICEVOX Core (sevenc-nanashi フォークの WASM ビルド, MIT) /
+     OpenJTalk 辞書 (open_jtalk_dic_utf_8-1.11) /
+     onnxruntime-web (MIT) / 音声モデル: VOICEVOX voicevox_vvm 0.16.4 (0.vvm)</p>
+  <p>本文: SFSH『女性の解放』(J.S.ミル) 要約ページ — 読み上げ用かなデータ (SFSH) を
+     AudioQuery へモーラ単位で適用しています (モーラ数が一致しない段落は辞書読みのまま)。</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
